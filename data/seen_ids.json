@@ -1,13 +1,4 @@
 [
-  "deepmind-gemini-reasoning-architecture-2026",
-  "huggingface-transformers-v5-quantization-kernels",
-  "openai-structured-tool-use-spec-update",
-  "arstechnica-eu-ai-act-open-weights-compliance-2026",
-  "simonwillison-sqlite-vec-hybrid-rag-benchmarks",
-  "interconnects-post-training-rlvr-scaling-laws",
-  "thedecoder-open-multimodal-ocr-document-parser",
-  "theverge-browser-webgpu-local-inference-standard",
-  "ansa-polo-supercalcolo-ai-factory-italia",
   "openai-4f74d0be6288",
   "openai-7dd96501f27b",
   "hugging-face-1850f503fa39",

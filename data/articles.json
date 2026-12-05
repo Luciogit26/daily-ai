@@ -1,172 +1,62 @@
 [
   {
+    "id": "hugging-face-5eca8860eaeb",
+    "published_at": "2026-12-04T00:00:00Z",
+    "title": "Rilascio di Qwen 4: intelligenza avanzata ottimizzata per dispositivi edge",
+    "category": "Modelli",
+    "summary": "Qwen 4 porta capacità di calcolo all'avanguardia direttamente su dispositivi mobili e hardware edge. Il modello garantisce prestazioni elevate riducendo al minimo i requisiti di memoria e latenza.",
+    "technical_takeaway": "Permette agli sviluppatori di implementare capacità di ragionamento complesse localmente su hardware con risorse limitate.",
+    "source_name": "Hugging Face",
+    "source_url": "https://huggingface.co/blog/qwen4"
+  },
+  {
+    "id": "hugging-face-c86dc9c84cf7",
+    "published_at": "2026-12-03T15:55:32Z",
+    "title": "Molmo 3: modello vision-language aperto con comprensione 3D nativa",
+    "category": "Modelli",
+    "summary": "Il nuovo modello open vision-language Molmo 3 introduce capacità avanzate di comprensione spaziale tridimensionale e grounding visivo. Questa versione estende l'interazione multimodale oltre i piani bidimensionali tradizionali.",
+    "technical_takeaway": "Offre ai ricercatori un modello aperto ideale per attività di robotica e analisi spaziale complessa.",
+    "source_name": "Hugging Face",
+    "source_url": "https://huggingface.co/blog/allenai/molmo3"
+  },
+  {
+    "id": "hugging-face-cbe7fe7c43bf",
+    "published_at": "2026-12-03T05:01:31Z",
+    "title": "VisionPsy2: spingere i confini dei VLM sotto il miliardo di parametri",
+    "category": "Modelli",
+    "summary": "VisionPsy2 stabilisce nuovi standard per i modelli linguistici visivi di dimensioni inferiori a un miliardo di parametri ottimizzati per l'esecuzione on-device. L'architettura dimostra che è possibile mantenere un'alta accuratezza visiva con footprint ridotti.",
+    "technical_takeaway": "Consente l'adozione efficiente di VLM in contesti edge dove il consumo energetico e la memoria sono critici.",
+    "source_name": "Hugging Face",
+    "source_url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
+  },
+  {
     "id": "hugging-face-02e2ad919a21",
     "published_at": "2026-12-02T15:06:47Z",
-    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-    "category": "Industria",
-    "summary": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-    "technical_takeaway": "Fonte verificata (Hugging Face): verifica dettagli e documentazione nel link originale.",
+    "title": "EVA-Bench si espande al multilingue: analisi dei benchmark AI",
+    "category": "Strumenti",
+    "summary": "Il framework di valutazione EVA-Bench introduce il supporto multilingue completo per analizzare i limiti dei modelli linguistici oltre il dataset in lingua inglese. L'analisi evidenzia discrepanze significative nelle prestazioni di ragionamento tra diverse lingue.",
+    "technical_takeaway": "Fornisce un framework rigoroso per valutare la vera generalizzazione linguistica dei modelli di frontiera.",
     "source_name": "Hugging Face",
     "source_url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
   },
   {
     "id": "hugging-face-8fe571ad384e",
     "published_at": "2026-12-02T00:00:00Z",
-    "title": "Voice Code Bench joins the Open ASR Leaderboard",
-    "category": "Industria",
-    "summary": "Voice Code Bench joins the Open ASR Leaderboard",
-    "technical_takeaway": "Fonte verificata (Hugging Face): verifica dettagli e documentazione nel link originale.",
+    "title": "Voice Code Bench integrato nella Open ASR Leaderboard",
+    "category": "Strumenti",
+    "summary": "Il benchmark Voice Code Bench entra ufficialmente a far parte della Open ASR Leaderboard, focalizzandosi sul riconoscimento vocale applicato al codice sorgente. Questo strumento misura l'accuratezza dei modelli di trascrizione con terminologia tecnica.",
+    "technical_takeaway": "Migliora la valutazione dei sistemi di speech-to-text focalizzandosi sui linguaggi di programmazione e termini tecnici.",
     "source_name": "Hugging Face",
     "source_url": "https://huggingface.co/blog/voice-code-bench"
   },
   {
     "id": "deepmind-44bff40c9fe9",
     "published_at": "2026-12-01T17:01:46Z",
-    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-    "category": "Industria",
-    "summary": "CellGemma: Predicting cell responses to help accelerate cancer research",
-    "technical_takeaway": "Fonte verificata (DeepMind): verifica dettagli e documentazione nel link originale.",
+    "title": "CellGemma: predizione delle risposte cellulari per la ricerca oncologica",
+    "category": "Modelli",
+    "summary": "Google DeepMind rilascia CellGemma, un modello specializzato nella previsione delle risposte biologiche cellulari per accelerare la ricerca sul cancro. Lo strumento elabora dati complessi per simulare interazioni molecolari e farmacologiche.",
+    "technical_takeaway": "Fornisce ai ricercatori biomedici un sistema basato su machine learning per orientare gli esperimenti di laboratorio.",
     "source_name": "DeepMind",
     "source_url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
-  },
-  {
-    "id": "deepmind-8865f1872d6a",
-    "published_at": "2026-12-01T16:58:29Z",
-    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-    "category": "Ricerca",
-    "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-    "technical_takeaway": "Fonte verificata (DeepMind): verifica dettagli e documentazione nel link originale.",
-    "source_name": "DeepMind",
-    "source_url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
-  },
-  {
-    "id": "hugging-face-167cc122864d",
-    "published_at": "2026-12-01T15:50:26Z",
-    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-    "category": "Industria",
-    "summary": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-    "technical_takeaway": "Fonte verificata (Hugging Face): verifica dettagli e documentazione nel link originale.",
-    "source_name": "Hugging Face",
-    "source_url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
-  },
-  {
-    "id": "hugging-face-10d2162787d2",
-    "published_at": "2026-11-30T22:15:02Z",
-    "title": "State of Open Source on Hugging Face: Fall 2026",
-    "category": "Industria",
-    "summary": "State of Open Source on Hugging Face: Fall 2026",
-    "technical_takeaway": "Fonte verificata (Hugging Face): verifica dettagli e documentazione nel link originale.",
-    "source_name": "Hugging Face",
-    "source_url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
-  },
-  {
-    "id": "deepmind-10ef75306f1d",
-    "published_at": "2026-11-24T13:07:53Z",
-    "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigra",
-    "category": "Strumenti",
-    "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-    "technical_takeaway": "Fonte verificata (DeepMind): verifica dettagli e documentazione nel link originale.",
-    "source_name": "DeepMind",
-    "source_url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/"
-  },
-  {
-    "id": "deepmind-3ffa5c39e01e",
-    "published_at": "2026-11-23T16:59:40Z",
-    "title": "Finding faster quantum algorithms with agents and formal verification",
-    "category": "Industria",
-    "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-    "technical_takeaway": "Fonte verificata (DeepMind): verifica dettagli e documentazione nel link originale.",
-    "source_name": "DeepMind",
-    "source_url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
-  },
-  {
-    "id": "deepmind-gemini-reasoning-architecture-2026",
-    "published_at": "2026-12-05T15:30:00Z",
-    "title": "DeepMind pubblica il report tecnico sulla nuova architettura di ragionamento adattivo",
-    "category": "Modelli",
-    "summary": "Il laboratorio Google DeepMind ha rilasciato i dettagli architetturali di un meccanismo di allocazione dinamica del compute in fase di inferenza. Il sistema calibra automaticamente la profondità della catena di pensiero in base alla complessità del prompt, riducendo la latenza fino al 42% sui compiti deterministici senza degradare l'accuratezza sui benchmark di codice e matematica.",
-    "technical_takeaway": "Consente di sostituire pipeline multi-modello (router + modello pesante) con un singolo endpoint a costo variabile in base alla difficoltà reale della richiesta.",
-    "source_name": "DeepMind",
-    "source_url": "https://deepmind.google/blog/"
-  },
-  {
-    "id": "huggingface-transformers-v5-quantization-kernels",
-    "published_at": "2026-12-05T12:15:00Z",
-    "title": "Hugging Face introduce kernel FP4 nativi e streaming dei pesi in Transformers",
-    "category": "Framework",
-    "summary": "L'aggiornamento introduce supporto di prima classe per la quantizzazione FP4 con calibrazione hardware-aware e caricamento progressivo dei tensori direttamente su GPU. I benchmark pubblicati mostrano una riduzione del 38% della VRAM richiesta per modelli da 70B parametri con perdita di perplessità inferiore allo 0,4%.",
-    "technical_takeaway": "Rende eseguibili in locale modelli di fascia enterprise su singole workstation da 24-32 GB di VRAM senza conversioni GGUF manuali.",
-    "source_name": "Hugging Face",
-    "source_url": "https://huggingface.co/blog"
-  },
-  {
-    "id": "openai-structured-tool-use-spec-update",
-    "published_at": "2026-12-05T09:40:00Z",
-    "title": "OpenAI aggiorna la specifica Structured Outputs per chiamate parallele deterministiche",
-    "category": "Strumenti",
-    "summary": "La nuova versione dell'API introduce vincoli grammaticali compilati lato server anche per chiamate a tool nidificati e schemi JSON ricorsivi. Il compilatore riduce il tempo di cold-start dello schema sotto i 15 ms e garantisce conformità sintattica al 100% nei flussi multi-agente.",
-    "technical_takeaway": "Elimina la necessità di retry loop e parser difensivi nelle pipeline di estrazione dati e orchestrazione di agenti in produzione.",
-    "source_name": "OpenAI",
-    "source_url": "https://openai.com/news/"
-  },
-  {
-    "id": "arstechnica-eu-ai-act-open-weights-compliance-2026",
-    "published_at": "2026-12-04T19:10:00Z",
-    "title": "AI Act europeo: pubblicate le linee guida tecniche per i modelli open-weights ad alto impatto",
-    "category": "Industria",
-    "summary": "L'AI Office europeo ha definito i criteri tecnici verificabili per distinguere i modelli open-source esenti dagli obblighi GPAI dai sistemi a rischio sistemico. Il documento specifica formati standardizzati per le model card, la tracciabilità dei dataset di addestramento e i test red-teaming pre-rilascio.",
-    "technical_takeaway": "Fornisce una checklist tecnica chiara per le aziende europee che distribuiscono o fanno fine-tuning su pesi aperti in ambito B2B.",
-    "source_name": "Ars Technica",
-    "source_url": "https://arstechnica.com/ai/"
-  },
-  {
-    "id": "simonwillison-sqlite-vec-hybrid-rag-benchmarks",
-    "published_at": "2026-12-04T16:05:00Z",
-    "title": "Benchmark indipendenti su RAG ibrido locale con SQLite, FTS5 e ricerca vettoriale",
-    "category": "Ricerca",
-    "summary": "Una serie di test riproducibili su corpus fino a 500.000 documenti confronta database vettoriali dedicati e soluzioni embedded basate su SQLite con Reciprocal Rank Fusion (RRF). Per basi di conoscenza di medie dimensioni, l'approccio embedded raggiunge latenze p95 sotto i 25 ms con zero infrastruttura distribuita.",
-    "technical_takeaway": "Dimostra che gran parte dei sistemi RAG aziendali può eliminare cluster vettoriali esterni a favore di un singolo file SQLite versionabile.",
-    "source_name": "Simon Willison",
-    "source_url": "https://simonwillison.net/"
-  },
-  {
-    "id": "interconnects-post-training-rlvr-scaling-laws",
-    "published_at": "2026-12-04T11:20:00Z",
-    "title": "Leggi di scaling del post-training: analisi empirica su Reinforcement Learning con ricompense verificabili",
-    "category": "Ricerca",
-    "summary": "Un'analisi comparativa su oltre 20 paper recenti documenta come il Reinforcement Learning con Verifiable Rewards (RLVR) stia superando il supervised fine-tuning tradizionale sui domini formali. Lo studio evidenzia tuttavia un plateau netto quando i verificatori automatici non coprono casi limite semantici.",
-    "technical_takeaway": "Indica che investire nella qualità degli ambienti di test e dei verificatori automatici rende più dell'aumento puro del dataset SFT.",
-    "source_name": "Interconnects",
-    "source_url": "https://www.interconnects.ai/"
-  },
-  {
-    "id": "thedecoder-open-multimodal-ocr-document-parser",
-    "published_at": "2026-12-03T17:45:00Z",
-    "title": "Rilasciato un modello open-weights da 3B parametri specializzato in OCR di tabelle e formule",
-    "category": "Modelli",
-    "summary": "Il nuovo modello vision-language con licenza Apache 2.0 converte PDF multipagina complessi, tabelle annidate e formule LaTeX direttamente in Markdown strutturato. Nei benchmark pubblici supera pipeline OCR commerciali a due stadi riducendo di 5 volte il costo per milione di pagine.",
-    "technical_takeaway": "Ottima alternativa self-hosted per l'ingestione documentale in sistemi di ricerca legale, finanziaria e scientifica.",
-    "source_name": "The Decoder",
-    "source_url": "https://thedecoder.com/"
-  },
-  {
-    "id": "theverge-browser-webgpu-local-inference-standard",
-    "published_at": "2026-12-03T13:15:00Z",
-    "title": "WebGPU raggiunge il supporto stabile per l'inferenza AI client-side su tutti i principali browser",
-    "category": "Strumenti",
-    "summary": "Con l'allineamento delle implementazioni WebGPU su desktop e mobile, le librerie ONNX Runtime Web e Transformers.js ottengono accelerazione hardware uniforme per modelli compatti di trascrizione, embedding e classificazione direttamente nel browser dell'utente.",
-    "technical_takeaway": "Abilita funzionalità AI privacy-first a costo server zero, eseguendo l'inferenza leggera direttamente sulla GPU del client.",
-    "source_name": "The Verge",
-    "source_url": "https://www.theverge.com/ai-artificial-intelligence"
-  },
-  {
-    "id": "ansa-polo-supercalcolo-ai-factory-italia",
-    "published_at": "2026-12-02T18:00:00Z",
-    "title": "Infrastruttura AI europea: attivati nuovi nodi di calcolo dedicati a ricerca e PMI in Italia",
-    "category": "Industria",
-    "summary": "Il consorzio di supercalcolo ha reso operative nuove partizioni GPU accessibili tramite bandi aperti per università, laboratori pubblici e startup tecnologiche impegnate nell'addestramento di modelli verticali. Sono previsti kit di onboarding standardizzati basati su Slurm e PyTorch distribuito.",
-    "technical_takeaway": "Offre accesso agevolato a compute ad alte prestazioni per team italiani ed europei che sviluppano modelli specialistici.",
-    "source_name": "ANSA",
-    "source_url": "https://www.ansa.it/"
   }
 ]

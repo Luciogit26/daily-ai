@@ -33,7 +33,7 @@ RELEASES_PATH = DATA_DIR / "releases.json"
 USER_AGENT = "DailyAiBot/1.0 (+https://github.com/Luciogit26/daily-ai)"
 HTTP_TIMEOUT = 15
 MAX_ITEMS_PER_FEED = 8
-MAX_NEW_ARTICLES_PER_RUN = 8
+MAX_NEW_ARTICLES_PER_RUN = 10
 
 # Fonti RSS configurate (priorità: lab -> tech -> indipendenti -> stampa generale)
 RSS_FEEDS: list[dict[str, Any]] = [
@@ -305,8 +305,8 @@ def call_gemini_editorial(candidates: list[dict[str, str]], api_key: str) -> lis
     if not api_key or not candidates:
         return None
 
-    model = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
-    endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={urllib.parse.quote(api_key)}"
+    env_model = os.environ.get("GEMINI_MODEL", "").strip()
+    models_to_try = [env_model] if env_model else ["gemini-flash-lite-latest", "gemini-flash-latest", "gemini-3.8-flash"]
 
     compact_input = [
         {
@@ -321,14 +321,14 @@ def call_gemini_editorial(candidates: list[dict[str, str]], api_key: str) -> lis
     ]
 
     prompt = (
-        "Sei il caporedattore tecnico della testata italiana 'Daily Ai'.\n"
+        "Sei il caporedattore tecnico della testata italiana 'Notizie Ai'.\n"
         "Valuta i seguenti articoli candidati e applica un FILTRO ANTI-RUMORE RIGOROSO:\n"
         "- SCARTA opinioni personali, clickbait, rumor non confermati, comunicati stampa commerciali senza sostanza tecnica, wrapper banali.\n"
         "- ACCETTA solo rilasci ufficiali di modelli/pesi aperti, framework/strumenti verificabili, paper con risultati empirici, o notizie di industria/normativa AI di reale impatto.\n"
-        f"- Seleziona al massimo {MAX_NEW_ARTICLES_PER_RUN} notizie migliori.\n"
+        f"- Seleziona al massimo {MAX_NEW_ARTICLES_PER_RUN} notizie migliori, bilanciando le fonti (lab ufficiali, testate tecniche, analisi indipendenti, stampa internazionale).\n"
         "Per ogni notizia accettata restituisci un oggetto JSON con questi campi esatti:\n"
         '- "id": lo stesso id ricevuto in input\n'
-        '- "title": titolo chiaro, fattuale, in italiano tecnico (max 90 caratteri)\n'
+        '- "title": titolo chiaro, fattuale, tradotto e scritto in italiano tecnico (max 90 caratteri)\n'
         '- "category": una sola tra "Modelli", "Framework", "Strumenti", "Ricerca", "Industria"\n'
         '- "summary": sintesi tecnica in italiano (2-3 frasi, concreta, zero enfasi pubblicitaria)\n'
         '- "technical_takeaway": impatto pratico per sviluppatori o ricercatori in 1 frase in italiano\n'
@@ -344,16 +344,30 @@ def call_gemini_editorial(candidates: list[dict[str, str]], api_key: str) -> lis
         },
     }
 
-    req = urllib.request.Request(
-        endpoint,
-        data=json.dumps(payload).encode("utf-8"),
-        headers={"Content-Type": "application/json", "User-Agent": USER_AGENT},
-        method="POST",
-    )
+    last_err: Exception | None = None
+    body: dict[str, Any] | None = None
+    for model in models_to_try:
+        endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={urllib.parse.quote(api_key)}"
+        req = urllib.request.Request(
+            endpoint,
+            data=json.dumps(payload).encode("utf-8"),
+            headers={"Content-Type": "application/json", "User-Agent": USER_AGENT},
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=45) as resp:
+                body = json.loads(resp.read().decode("utf-8"))
+            print(f"[AI] Redazione Gemini completata con modello: {model}")
+            break
+        except Exception as exc:
+            last_err = exc
+            print(f"[WARN] Modello {model} fallito ({exc}), provo successivo...")
+
+    if body is None:
+        print(f"[WARN] Gemini API non disponibile ({last_err}); attivo fallback euristico.")
+        return None
 
     try:
-        with urllib.request.urlopen(req, timeout=35) as resp:
-            body = json.loads(resp.read().decode("utf-8"))
         text = body["candidates"][0]["content"]["parts"][0]["text"].strip()
         # Rimuove eventuali fence markdown
         text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text, flags=re.DOTALL)
@@ -388,7 +402,7 @@ def call_gemini_editorial(candidates: list[dict[str, str]], api_key: str) -> lis
             )
         return results
     except Exception as exc:
-        print(f"[WARN] Gemini API non disponibile o errore ({exc}); attivo fallback euristico.")
+        print(f"[WARN] Errore parsing risposta Gemini ({exc}); attivo fallback euristico.")
         return None
 
 
