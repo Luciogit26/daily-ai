@@ -1,5 +1,85 @@
 [
   {
+    "id": "hugging-face-02e2ad919a21",
+    "published_at": "2026-12-02T15:06:47Z",
+    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "category": "Industria",
+    "summary": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "technical_takeaway": "Fonte verificata (Hugging Face): verifica dettagli e documentazione nel link originale.",
+    "source_name": "Hugging Face",
+    "source_url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+  },
+  {
+    "id": "hugging-face-8fe571ad384e",
+    "published_at": "2026-12-02T00:00:00Z",
+    "title": "Voice Code Bench joins the Open ASR Leaderboard",
+    "category": "Industria",
+    "summary": "Voice Code Bench joins the Open ASR Leaderboard",
+    "technical_takeaway": "Fonte verificata (Hugging Face): verifica dettagli e documentazione nel link originale.",
+    "source_name": "Hugging Face",
+    "source_url": "https://huggingface.co/blog/voice-code-bench"
+  },
+  {
+    "id": "deepmind-44bff40c9fe9",
+    "published_at": "2026-12-01T17:01:46Z",
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "category": "Industria",
+    "summary": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "technical_takeaway": "Fonte verificata (DeepMind): verifica dettagli e documentazione nel link originale.",
+    "source_name": "DeepMind",
+    "source_url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+  },
+  {
+    "id": "deepmind-8865f1872d6a",
+    "published_at": "2026-12-01T16:58:29Z",
+    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "category": "Ricerca",
+    "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+    "technical_takeaway": "Fonte verificata (DeepMind): verifica dettagli e documentazione nel link originale.",
+    "source_name": "DeepMind",
+    "source_url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+  },
+  {
+    "id": "hugging-face-167cc122864d",
+    "published_at": "2026-12-01T15:50:26Z",
+    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+    "category": "Industria",
+    "summary": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+    "technical_takeaway": "Fonte verificata (Hugging Face): verifica dettagli e documentazione nel link originale.",
+    "source_name": "Hugging Face",
+    "source_url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
+  },
+  {
+    "id": "hugging-face-10d2162787d2",
+    "published_at": "2026-11-30T22:15:02Z",
+    "title": "State of Open Source on Hugging Face: Fall 2026",
+    "category": "Industria",
+    "summary": "State of Open Source on Hugging Face: Fall 2026",
+    "technical_takeaway": "Fonte verificata (Hugging Face): verifica dettagli e documentazione nel link originale.",
+    "source_name": "Hugging Face",
+    "source_url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+  },
+  {
+    "id": "deepmind-10ef75306f1d",
+    "published_at": "2026-11-24T13:07:53Z",
+    "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigra",
+    "category": "Strumenti",
+    "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+    "technical_takeaway": "Fonte verificata (DeepMind): verifica dettagli e documentazione nel link originale.",
+    "source_name": "DeepMind",
+    "source_url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/"
+  },
+  {
+    "id": "deepmind-3ffa5c39e01e",
+    "published_at": "2026-11-23T16:59:40Z",
+    "title": "Finding faster quantum algorithms with agents and formal verification",
+    "category": "Industria",
+    "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+    "technical_takeaway": "Fonte verificata (DeepMind): verifica dettagli e documentazione nel link originale.",
+    "source_name": "DeepMind",
+    "source_url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
+  },
+  {
     "id": "deepmind-gemini-reasoning-architecture-2026",
     "published_at": "2026-12-05T15:30:00Z",
     "title": "DeepMind pubblica il report tecnico sulla nuova architettura di ragionamento adattivo",
