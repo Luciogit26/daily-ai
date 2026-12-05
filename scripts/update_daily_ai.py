@@ -29,6 +29,7 @@ DATA_DIR = ROOT_DIR / "data"
 ARTICLES_PATH = DATA_DIR / "articles.json"
 SEEN_IDS_PATH = DATA_DIR / "seen_ids.json"
 RELEASES_PATH = DATA_DIR / "releases.json"
+META_PATH = DATA_DIR / "meta.json"
 
 USER_AGENT = "DailyAiBot/1.0 (+https://github.com/Luciogit26/daily-ai)"
 HTTP_TIMEOUT = 15
@@ -572,6 +573,7 @@ def main() -> int:
     print("=== Daily Ai: avvio ciclo di aggiornamento ===")
     new_articles = update_articles()
     new_releases = update_github_releases()
+    save_json(META_PATH, {"last_updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")})
     print(f"=== Completato: +{new_articles} articoli, +{new_releases} nuove release ===")
     return 0
 

@@ -6,6 +6,7 @@
 
 const DATA_URL = 'data/articles.json';
 const RELEASES_URL = 'data/releases.json';
+const META_URL = 'data/meta.json';
 const COUNTER_NAMESPACE = 'notizie-ai-luciogit26';
 const COUNTER_KEY = 'visits';
 const FEATURED_COUNT = 4; // 1 notizia di apertura + 3 in evidenza
@@ -326,7 +327,26 @@ async function loadArticles() {
     }
 
     hideStatus();
-    els.lastUpdated.textContent = formatDateTimeIT(state.articles[0].published_at);
+    const candidates = [new Date(state.articles[0].published_at).getTime()];
+    const lastModHeader = response.headers.get('Last-Modified');
+    if (lastModHeader) {
+      const lm = new Date(lastModHeader).getTime();
+      if (!Number.isNaN(lm)) candidates.push(lm);
+    }
+    try {
+      const metaResp = await fetch(`${META_URL}?v=${Date.now()}`, { cache: 'no-store' });
+      if (metaResp.ok) {
+        const meta = await metaResp.json();
+        if (meta && meta.last_updated) {
+          const mt = new Date(meta.last_updated).getTime();
+          if (!Number.isNaN(mt)) candidates.push(mt);
+        }
+      }
+    } catch {
+      // Fallback silenzioso su Last-Modified / articolo più recente
+    }
+    const latestTs = Math.max(...candidates.filter((t) => !Number.isNaN(t)));
+    els.lastUpdated.textContent = formatDateTimeIT(new Date(latestTs).toISOString());
     renderFeatured();
     renderCategoryFilters();
     renderArchive();
