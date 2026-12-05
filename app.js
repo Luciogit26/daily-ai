@@ -6,6 +6,8 @@
 
 const DATA_URL = 'data/articles.json';
 const RELEASES_URL = 'data/releases.json';
+const COUNTER_NAMESPACE = 'notizie-ai-luciogit26';
+const COUNTER_KEY = 'visits';
 const FEATURED_COUNT = 4; // 1 notizia di apertura + 3 in evidenza
 
 const state = {
@@ -20,6 +22,7 @@ const state = {
 const els = {
   todayDate: document.getElementById('today-date'),
   lastUpdated: document.getElementById('last-updated'),
+  visitCount: document.getElementById('visit-count-badge'),
   articleCount: document.getElementById('article-count-badge'),
   themeToggle: document.getElementById('theme-toggle'),
   themeIcon: document.getElementById('theme-icon'),
@@ -409,6 +412,34 @@ async function loadReleases() {
   }
 }
 
+/* ---------- Contatore Visite Persistente ---------- */
+
+async function loadVisitCounter() {
+  if (!els.visitCount) return;
+  try {
+    const isLocal = ['localhost', '127.0.0.1', ''].includes(window.location.hostname);
+    const alreadyCounted = sessionStorage.getItem('notizie-ai-visit-counted') === '1';
+    const action = (!isLocal && !alreadyCounted) ? 'hit' : 'get';
+    const url = `https://abacus.jasoncameron.dev/${action}/${COUNTER_NAMESPACE}/${COUNTER_KEY}`;
+
+    const response = await fetch(url, { cache: 'no-store' });
+    if (!response.ok) return;
+    const data = await response.json();
+    if (typeof data.value !== 'number') return;
+
+    if (action === 'hit') {
+      sessionStorage.setItem('notizie-ai-visit-counted', '1');
+    }
+
+    const formatted = new Intl.NumberFormat('it-IT').format(data.value);
+    const label = data.value === 1 ? 'visita' : 'visite';
+    els.visitCount.textContent = `👁 ${formatted} ${label}`;
+    els.visitCount.classList.remove('hidden');
+  } catch {
+    // Fallback silenzioso se bloccato o offline
+  }
+}
+
 /* ---------- Bootstrap ---------- */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -418,4 +449,5 @@ document.addEventListener('DOMContentLoaded', () => {
   initReleaseTabs();
   loadArticles();
   loadReleases();
+  loadVisitCounter();
 });
