@@ -1,0 +1,65 @@
+[
+  {
+    "id": "gh-7a7ca6a13d6f",
+    "name": "modelcontextprotocol/servers",
+    "type": "MCP",
+    "tag": "v2.7.0",
+    "description": "Collezione ufficiale dei server MCP di riferimento per filesystem, Git, database e browser automation.",
+    "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0",
+    "updated_at": "2026-12-05T09:05:24Z"
+  },
+  {
+    "id": "gh-a9cd208c224f",
+    "name": "upstash/context7",
+    "type": "MCP",
+    "tag": "@upstash/context7-mcp@4.",
+    "description": "Server MCP che fornisce documentazione aggiornata e versionata delle librerie direttamente nel prompt.",
+    "url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.4",
+    "updated_at": "2026-12-04T11:36:19Z"
+  },
+  {
+    "id": "gh-f67861791956",
+    "name": "ggml-org/llama.cpp",
+    "type": "Release",
+    "tag": "v1.1.1",
+    "description": "Ottimizzazioni CUDA/Metal per modelli MoE sparsi e nuova modalità server compatibile OpenAI Responses.",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1",
+    "updated_at": "2026-12-04T08:21:49Z"
+  },
+  {
+    "id": "gh-658041d9da6a",
+    "name": "ollama/ollama",
+    "type": "Release",
+    "tag": "v0.40.21",
+    "description": "Gestione multi-GPU migliorata, supporto structured outputs esteso e avvio rapido dei modelli vision.",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
+    "updated_at": "2026-12-04T03:20:31Z"
+  },
+  {
+    "id": "gh-ee54398caa24",
+    "name": "github/github-mcp-server",
+    "type": "MCP",
+    "tag": "v2.3.0",
+    "description": "Server MCP ufficiale GitHub per interrogare PR, issue, release, workflow e code search via API.",
+    "url": "https://github.com/github/github-mcp-server/releases/tag/v2.3.0",
+    "updated_at": "2026-11-24T15:31:54Z"
+  },
+  {
+    "id": "gh-aea08d4a0d10",
+    "name": "microsoft/playwright-mcp",
+    "type": "MCP",
+    "tag": "v0.0.86",
+    "description": "Server MCP basato sull'accessibility tree di Playwright per navigazione web deterministica e leggera.",
+    "url": "https://github.com/microsoft/playwright-mcp/releases/tag/v0.0.86",
+    "updated_at": "2026-11-18T18:50:38Z"
+  },
+  {
+    "id": "gh-8d5490de58c1",
+    "name": "vllm-project/vllm",
+    "type": "Release",
+    "tag": "v0.34.0",
+    "description": "Motore di inferenza ad alto throughput: aggiunto supporto FP4 nativo e caching prefissi distribuito.",
+    "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
+    "updated_at": "2026-11-16T23:22:00Z"
+  }
+]

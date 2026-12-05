@@ -1,0 +1,16 @@
+# Credenziali e file locali di lavoro
+git_hub.txt
+a.txt
+code.txt
+Mcp_utili.txt
+Gemini_Generated_Image.jpeg
+.env
+.env.*
+
+# Python & OS
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db

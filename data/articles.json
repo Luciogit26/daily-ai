@@ -1,0 +1,92 @@
+[
+  {
+    "id": "deepmind-gemini-reasoning-architecture-2026",
+    "published_at": "2026-12-05T15:30:00Z",
+    "title": "DeepMind pubblica il report tecnico sulla nuova architettura di ragionamento adattivo",
+    "category": "Modelli",
+    "summary": "Il laboratorio Google DeepMind ha rilasciato i dettagli architetturali di un meccanismo di allocazione dinamica del compute in fase di inferenza. Il sistema calibra automaticamente la profondità della catena di pensiero in base alla complessità del prompt, riducendo la latenza fino al 42% sui compiti deterministici senza degradare l'accuratezza sui benchmark di codice e matematica.",
+    "technical_takeaway": "Consente di sostituire pipeline multi-modello (router + modello pesante) con un singolo endpoint a costo variabile in base alla difficoltà reale della richiesta.",
+    "source_name": "DeepMind",
+    "source_url": "https://deepmind.google/blog/"
+  },
+  {
+    "id": "huggingface-transformers-v5-quantization-kernels",
+    "published_at": "2026-12-05T12:15:00Z",
+    "title": "Hugging Face introduce kernel FP4 nativi e streaming dei pesi in Transformers",
+    "category": "Framework",
+    "summary": "L'aggiornamento introduce supporto di prima classe per la quantizzazione FP4 con calibrazione hardware-aware e caricamento progressivo dei tensori direttamente su GPU. I benchmark pubblicati mostrano una riduzione del 38% della VRAM richiesta per modelli da 70B parametri con perdita di perplessità inferiore allo 0,4%.",
+    "technical_takeaway": "Rende eseguibili in locale modelli di fascia enterprise su singole workstation da 24-32 GB di VRAM senza conversioni GGUF manuali.",
+    "source_name": "Hugging Face",
+    "source_url": "https://huggingface.co/blog"
+  },
+  {
+    "id": "openai-structured-tool-use-spec-update",
+    "published_at": "2026-12-05T09:40:00Z",
+    "title": "OpenAI aggiorna la specifica Structured Outputs per chiamate parallele deterministiche",
+    "category": "Strumenti",
+    "summary": "La nuova versione dell'API introduce vincoli grammaticali compilati lato server anche per chiamate a tool nidificati e schemi JSON ricorsivi. Il compilatore riduce il tempo di cold-start dello schema sotto i 15 ms e garantisce conformità sintattica al 100% nei flussi multi-agente.",
+    "technical_takeaway": "Elimina la necessità di retry loop e parser difensivi nelle pipeline di estrazione dati e orchestrazione di agenti in produzione.",
+    "source_name": "OpenAI",
+    "source_url": "https://openai.com/news/"
+  },
+  {
+    "id": "arstechnica-eu-ai-act-open-weights-compliance-2026",
+    "published_at": "2026-12-04T19:10:00Z",
+    "title": "AI Act europeo: pubblicate le linee guida tecniche per i modelli open-weights ad alto impatto",
+    "category": "Industria",
+    "summary": "L'AI Office europeo ha definito i criteri tecnici verificabili per distinguere i modelli open-source esenti dagli obblighi GPAI dai sistemi a rischio sistemico. Il documento specifica formati standardizzati per le model card, la tracciabilità dei dataset di addestramento e i test red-teaming pre-rilascio.",
+    "technical_takeaway": "Fornisce una checklist tecnica chiara per le aziende europee che distribuiscono o fanno fine-tuning su pesi aperti in ambito B2B.",
+    "source_name": "Ars Technica",
+    "source_url": "https://arstechnica.com/ai/"
+  },
+  {
+    "id": "simonwillison-sqlite-vec-hybrid-rag-benchmarks",
+    "published_at": "2026-12-04T16:05:00Z",
+    "title": "Benchmark indipendenti su RAG ibrido locale con SQLite, FTS5 e ricerca vettoriale",
+    "category": "Ricerca",
+    "summary": "Una serie di test riproducibili su corpus fino a 500.000 documenti confronta database vettoriali dedicati e soluzioni embedded basate su SQLite con Reciprocal Rank Fusion (RRF). Per basi di conoscenza di medie dimensioni, l'approccio embedded raggiunge latenze p95 sotto i 25 ms con zero infrastruttura distribuita.",
+    "technical_takeaway": "Dimostra che gran parte dei sistemi RAG aziendali può eliminare cluster vettoriali esterni a favore di un singolo file SQLite versionabile.",
+    "source_name": "Simon Willison",
+    "source_url": "https://simonwillison.net/"
+  },
+  {
+    "id": "interconnects-post-training-rlvr-scaling-laws",
+    "published_at": "2026-12-04T11:20:00Z",
+    "title": "Leggi di scaling del post-training: analisi empirica su Reinforcement Learning con ricompense verificabili",
+    "category": "Ricerca",
+    "summary": "Un'analisi comparativa su oltre 20 paper recenti documenta come il Reinforcement Learning con Verifiable Rewards (RLVR) stia superando il supervised fine-tuning tradizionale sui domini formali. Lo studio evidenzia tuttavia un plateau netto quando i verificatori automatici non coprono casi limite semantici.",
+    "technical_takeaway": "Indica che investire nella qualità degli ambienti di test e dei verificatori automatici rende più dell'aumento puro del dataset SFT.",
+    "source_name": "Interconnects",
+    "source_url": "https://www.interconnects.ai/"
+  },
+  {
+    "id": "thedecoder-open-multimodal-ocr-document-parser",
+    "published_at": "2026-12-03T17:45:00Z",
+    "title": "Rilasciato un modello open-weights da 3B parametri specializzato in OCR di tabelle e formule",
+    "category": "Modelli",
+    "summary": "Il nuovo modello vision-language con licenza Apache 2.0 converte PDF multipagina complessi, tabelle annidate e formule LaTeX direttamente in Markdown strutturato. Nei benchmark pubblici supera pipeline OCR commerciali a due stadi riducendo di 5 volte il costo per milione di pagine.",
+    "technical_takeaway": "Ottima alternativa self-hosted per l'ingestione documentale in sistemi di ricerca legale, finanziaria e scientifica.",
+    "source_name": "The Decoder",
+    "source_url": "https://thedecoder.com/"
+  },
+  {
+    "id": "theverge-browser-webgpu-local-inference-standard",
+    "published_at": "2026-12-03T13:15:00Z",
+    "title": "WebGPU raggiunge il supporto stabile per l'inferenza AI client-side su tutti i principali browser",
+    "category": "Strumenti",
+    "summary": "Con l'allineamento delle implementazioni WebGPU su desktop e mobile, le librerie ONNX Runtime Web e Transformers.js ottengono accelerazione hardware uniforme per modelli compatti di trascrizione, embedding e classificazione direttamente nel browser dell'utente.",
+    "technical_takeaway": "Abilita funzionalità AI privacy-first a costo server zero, eseguendo l'inferenza leggera direttamente sulla GPU del client.",
+    "source_name": "The Verge",
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence"
+  },
+  {
+    "id": "ansa-polo-supercalcolo-ai-factory-italia",
+    "published_at": "2026-12-02T18:00:00Z",
+    "title": "Infrastruttura AI europea: attivati nuovi nodi di calcolo dedicati a ricerca e PMI in Italia",
+    "category": "Industria",
+    "summary": "Il consorzio di supercalcolo ha reso operative nuove partizioni GPU accessibili tramite bandi aperti per università, laboratori pubblici e startup tecnologiche impegnate nell'addestramento di modelli verticali. Sono previsti kit di onboarding standardizzati basati su Slurm e PyTorch distribuito.",
+    "technical_takeaway": "Offre accesso agevolato a compute ad alte prestazioni per team italiani ed europei che sviluppano modelli specialistici.",
+    "source_name": "ANSA",
+    "source_url": "https://www.ansa.it/"
+  }
+]

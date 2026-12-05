@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="it" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Ai — Notizie aggiornate sulla Ai</title>
+  <meta name="description" content="Daily Ai: rassegna tecnica e indipendente su modelli, framework, strumenti, ricerca e industria dell'intelligenza artificiale.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Barra superiore di edizione -->
+  <div class="edition-bar">
+    <div class="container edition-bar-inner">
+      <div class="edition-meta">
+        <span id="today-date" class="edition-date">Edizione odierna</span>
+        <span class="meta-sep" aria-hidden="true">•</span>
+        <span class="update-pill" id="last-updated-wrapper">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>Ultimo aggiornamento: <strong id="last-updated">caricamento…</strong></span>
+        </span>
+      </div>
+      <div class="edition-actions">
+        <span id="article-count-badge" class="mono-stat">0 articoli</span>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Cambia tema chiaro o scuro" title="Cambia tema">
+          <span class="theme-icon" id="theme-icon" aria-hidden="true">☾</span>
+          <span class="theme-label" id="theme-label">Scuro</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Testata editoriale -->
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <a href="#" class="brand-link" aria-label="Daily Ai - Notizie aggiornate sulla Ai">
+        <img src="assets/logo-light.png" alt="Daily Ai - Notizie aggiornate sulla Ai" class="brand-logo logo-light">
+        <img src="assets/logo-dark.png" alt="Daily Ai - Notizie aggiornate sulla Ai" class="brand-logo logo-dark">
+      </a>
+      <p class="masthead-tagline">
+        Selezione tecnica ad alto segnale: rilasci di modelli, framework open-source, ricerca verificabile e notizie chiave dall'ecosistema AI globale.
+      </p>
+      <nav class="masthead-nav" aria-label="Navigazione principale">
+        <a href="#primo-piano">In Primo Piano</a>
+        <a href="#archivio">Archivio Notizie</a>
+        <a href="#github-radar">MCP &amp; GitHub</a>
+        <a href="#criteri">Fonti &amp; Criteri</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- Stato di errore / caricamento / archivio vuoto -->
+    <section id="status-banner" class="status-banner hidden" role="status" aria-live="polite"></section>
+
+    <div class="editorial-shell">
+      <!-- Colonna principale: Primo Piano + Archivio -->
+      <div class="editorial-main">
+        <!-- Sezione 1: Notizie in Primo Piano -->
+        <section id="primo-piano" class="section-block" aria-labelledby="heading-featured">
+          <div class="section-header">
+            <div class="section-title-group">
+              <span class="section-kicker">Edizione Corrente</span>
+              <h2 id="heading-featured" class="section-title">Notizie in Primo Piano</h2>
+            </div>
+            <span class="section-sub">Le novità più rilevanti dell'ultimo ciclo</span>
+          </div>
+
+          <div id="featured-grid" class="featured-layout">
+            <!-- Popolato da app.js -->
+          </div>
+        </section>
+
+        <!-- Sezione 2: Archivio Notizie Precedenti -->
+        <section id="archivio" class="section-block archive-section" aria-labelledby="heading-archive">
+          <div class="section-header">
+            <div class="section-title-group">
+              <span class="section-kicker">Storico Cumulativo</span>
+              <h2 id="heading-archive" class="section-title">Archivio Notizie Precedenti</h2>
+            </div>
+            <span id="archive-results-info" class="section-sub">Tutte le pubblicazioni in ordine cronologico</span>
+          </div>
+
+          <!-- Barra filtri e ricerca -->
+          <div class="archive-controls">
+            <div id="category-filters" class="filter-pills" role="group" aria-label="Filtra per categoria">
+              <!-- Popolato da app.js -->
+            </div>
+            <div class="search-box">
+              <svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input type="search" id="search-input" placeholder="Cerca titolo, sintesi, fonte..." aria-label="Cerca negli articoli">
+              <button type="button" id="search-clear" class="search-clear hidden" aria-label="Pulisci ricerca">×</button>
+            </div>
+          </div>
+
+          <div id="archive-list" class="archive-grid">
+            <!-- Popolato da app.js -->
+          </div>
+
+          <div id="archive-empty" class="empty-filter-state hidden">
+            <p>Nessun articolo corrisponde ai filtri selezionati.</p>
+            <button type="button" id="reset-filters-btn" class="btn-secondary">Mostra tutte le notizie</button>
+          </div>
+        </section>
+      </div>
+
+      <!-- Colonna destra: Radar Ultime MCP & GitHub Releases -->
+      <aside id="github-radar" class="editorial-sidebar" aria-labelledby="heading-releases">
+        <div class="radar-panel">
+          <div class="radar-header">
+            <span class="section-kicker">Open Source &amp; MCP</span>
+            <h2 id="heading-releases" class="radar-title">Ultime MCP &amp; GitHub Releases</h2>
+            <p class="radar-subtitle">Server MCP e rilasci tecnici verificati su GitHub.</p>
+          </div>
+
+          <div id="release-tabs" class="radar-tabs" role="group" aria-label="Filtra rilasci GitHub e MCP">
+            <button type="button" class="radar-tab active" data-release-type="Tutti">Tutti</button>
+            <button type="button" class="radar-tab" data-release-type="MCP">MCP</button>
+            <button type="button" class="radar-tab" data-release-type="Release">Release</button>
+          </div>
+
+          <ul id="releases-list" class="radar-list">
+            <!-- Popolato da app.js -->
+          </ul>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Sezione informativa: Fonti e Criteri editoriali -->
+    <section id="criteri" class="editorial-policy">
+      <div class="policy-grid">
+        <div>
+          <span class="section-kicker">Linea Editoriale</span>
+          <h3>Filtro Anti-Rumore</h3>
+          <p>
+            Daily Ai pubblica esclusivamente rilasci ufficiali di modelli e pesi aperti, framework e strumenti con repository verificabile,
+            ricerca empirica riproducibile e notizie fattuali ad alto impatto. Scarta opinioni, clickbait, rumor e comunicati promozionali.
+          </p>
+        </div>
+        <div>
+          <span class="section-kicker">Fonti Monitorate</span>
+          <h3>Ecosistema &amp; Testate</h3>
+          <p class="sources-list">
+            <strong>Lab ufficiali:</strong> OpenAI, DeepMind, Hugging Face<br>
+            <strong>Testate tecniche:</strong> Ars Technica, The Verge, The Decoder, MarkTechPost, Simon Willison, Interconnects<br>
+            <strong>Stampa generale (solo AI):</strong> Corriere, ANSA, BBC World, NYT World, The Guardian
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Daily Ai</strong> — Notizie aggiornate sulla Ai · Testata tecnica statica e autonoma.</p>
+      <p class="footer-note">Aggiornamento automatico ogni 12 ore · Archiviazione cronologica persistente.</p>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
