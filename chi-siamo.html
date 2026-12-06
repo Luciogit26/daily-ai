@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="it" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chi siamo — Notizie Ai</title>
+  <meta name="description" content="Chi siamo: architettura editoriale automatizzata, fonti tecniche verificate e trasparenza AI Act di Notizie Ai.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://notizie-ai.pages.dev/chi-siamo">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="edition-bar">
+    <div class="container edition-bar-inner">
+      <div class="edition-meta">
+        <a href="/" class="back-home-link">← Torna alla Prima Pagina</a>
+      </div>
+      <div class="edition-actions">
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Cambia tema chiaro o scuro">
+          <span class="theme-icon" id="theme-icon" aria-hidden="true">☾</span>
+          <span class="theme-label" id="theme-label">Scuro</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <header class="masthead masthead-compact">
+    <div class="container masthead-inner">
+      <a href="/" class="brand-link" aria-label="Notizie Ai - Torna alla home">
+        <div class="brand-wordmark">
+          <div class="brand-title">
+            <span class="brand-main">Notizie</span><span class="brand-ai">Ai</span>
+          </div>
+          <div class="brand-sub">Notizie aggiornate sulla Ai</div>
+          <div class="brand-bar" aria-hidden="true"></div>
+        </div>
+      </a>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <article class="legal-card">
+      <span class="section-kicker">Informazioni &amp; Trasparenza</span>
+      <h1 class="legal-title">Chi siamo</h1>
+
+      <p>
+        <strong>Notizie Ai</strong> è un osservatorio digitale indipendente dedicato all'ecosistema dell'intelligenza artificiale,
+        del machine learning, dei modelli open-weights e degli strumenti per sviluppatori.
+      </p>
+
+      <h2>Architettura e Automazione Editoriale</h2>
+      <p>
+        Questo progetto nasce come esperimento tecnologico avanzato ed è gestito, curato e aggiornato tramite una pipeline
+        software automatizzata basata su intelligenza artificiale:
+      </p>
+      <ul>
+        <li><strong>Aggregazione e Monitoraggio:</strong> script dedicati analizzano periodicamente blog ufficiali dei laboratori AI, testate tecniche, analisi indipendenti, repository GitHub (incluso l'ecosistema MCP) e stampa internazionale.</li>
+        <li><strong>Filtro Anti-Rumore e Sintesi:</strong> modelli di linguaggio naturale (LLM) scartano clickbait, opinioni e comunicati promozionali, estraendo le novità tecniche verificabili e redigendo schede sintetiche in italiano.</li>
+        <li><strong>Pubblicazione Continua:</strong> una pipeline di Continuous Deployment aggiorna automaticamente le pagine statiche, l'archivio storico e i feed del sito ogni 12 ore.</li>
+      </ul>
+
+      <h2>Trasparenza sui Contenuti Generativi (AI Act)</h2>
+      <p>In conformità con i principi di trasparenza previsti dall'art. 50 del Regolamento (UE) 2024/1689 (AI Act):</p>
+      <ul>
+        <li>I titoli, le sintesi e gli impatti tecnici sono elaborati tramite modelli di intelligenza artificiale a partire da fonti primarie pubbliche, sempre citate e linkate.</li>
+        <li>Nonostante i filtri algoritmici volti a ridurre errori fattuali o imprecisioni, i contenuti hanno finalità esclusivamente informativa e divulgativa.</li>
+        <li>L'infrastruttura tecnica e la supervisione generale fanno capo a un gestore umano, raggiungibile tramite la pagina <a href="/contatti">Contatti</a> per verifiche, correzioni o richieste di rettifica.</li>
+      </ul>
+
+      <h2>Nota editoriale (Legge n. 62/2001)</h2>
+      <p>
+        Notizie Ai è un progetto tecnico sperimentale di rassegna automatizzata senza scopo di lucro e
+        <strong>non costituisce testata giornalistica</strong> ai sensi della Legge n. 62 del 7 marzo 2001.
+      </p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p><strong>Notizie Ai</strong> — Progetto sperimentale di rassegna AI automatizzata (non costituisce testata giornalistica ex L. 62/2001).</p>
+      </div>
+      <nav class="footer-links" aria-label="Link legali e informativi">
+        <a href="/chi-siamo">Chi siamo</a>
+        <a href="/contatti">Contatti</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/cookie">Cookie</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('theme-toggle');
+      const icon = document.getElementById('theme-icon');
+      const label = document.getElementById('theme-label');
+      function apply(t) {
+        document.documentElement.setAttribute('data-theme', t);
+        icon.textContent = t === 'dark' ? '☀' : '☾';
+        label.textContent = t === 'dark' ? 'Chiaro' : 'Scuro';
+      }
+      const saved = localStorage.getItem('daily-ai-theme');
+      const prefDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      apply(saved || (prefDark ? 'dark' : 'light'));
+      btn.addEventListener('click', () => {
+        const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        apply(next);
+        localStorage.setItem('daily-ai-theme', next);
+      });
+    })();
+  </script>
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a4f1270f228148b2b80f670c51e6032a"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

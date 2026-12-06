@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="it" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cookie Policy — Notizie Ai</title>
+  <meta name="description" content="Informativa estesa su cookie, localStorage e tecnologie tecniche utilizzate su Notizie Ai.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://notizie-ai.pages.dev/cookie">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="edition-bar">
+    <div class="container edition-bar-inner">
+      <div class="edition-meta">
+        <a href="/" class="back-home-link">← Torna alla Prima Pagina</a>
+      </div>
+      <div class="edition-actions">
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Cambia tema chiaro o scuro">
+          <span class="theme-icon" id="theme-icon" aria-hidden="true">☾</span>
+          <span class="theme-label" id="theme-label">Scuro</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <header class="masthead masthead-compact">
+    <div class="container masthead-inner">
+      <a href="/" class="brand-link" aria-label="Notizie Ai - Torna alla home">
+        <div class="brand-wordmark">
+          <div class="brand-title">
+            <span class="brand-main">Notizie</span><span class="brand-ai">Ai</span>
+          </div>
+          <div class="brand-sub">Notizie aggiornate sulla Ai</div>
+          <div class="brand-bar" aria-hidden="true"></div>
+        </div>
+      </a>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <article class="legal-card">
+      <span class="section-kicker">Direttiva ePrivacy &amp; Codice Privacy</span>
+      <h1 class="legal-title">Cookie Policy</h1>
+
+      <p>
+        La presente informativa illustra l'utilizzo di cookie e tecnologie tecniche di archiviazione locale all'interno del
+        sito <strong>Notizie Ai</strong> (<code>https://notizie-ai.pages.dev</code>).
+      </p>
+
+      <h2>1. Cosa sono i Cookie e lo Storage Locale</h2>
+      <p>
+        I cookie sono brevi file di testo che i siti visitati inviano al browser dell'utente; in modo analogo,
+        <code>localStorage</code> e <code>sessionStorage</code> permettono al browser di memorizzare piccole preferenze
+        tecniche localmente sul dispositivo senza inviarle a terzi.
+      </p>
+
+      <h2>2. Strumenti Tecnici Strettamente Necessari</h2>
+      <ul>
+        <li><strong>Infrastruttura Cloudflare Pages:</strong> può impiegare identificatori tecnici temporanei di sicurezza (es. protezione anti-bot o anti-DDoS) strettamente necessari all'erogazione sicura delle pagine.</li>
+        <li><strong>Preferenza tema (<code>localStorage</code>):</strong> memorizza esclusivamente la scelta tra tema Chiaro e Scuro (chiave <code>daily-ai-theme</code>).</li>
+        <li><strong>Sessione contatore visite (<code>sessionStorage</code>):</strong> memorizza un flag temporaneo di sessione (<code>notizie-ai-visit-counted</code>) al solo scopo di non incrementare più volte il contatore aggregato ai refresh della pagina; viene eliminato automaticamente alla chiusura della scheda.</li>
+      </ul>
+      <p>
+        Per questi strumenti strettamente tecnici <strong>non è richiesto il preventivo consenso dell'utente</strong>
+        (art. 122 del D.Lgs. 196/2003 e Linee guida del Garante Privacy).
+      </p>
+
+      <h2>3. Cookie di Profilazione, Analitica e Pubblicità</h2>
+      <p>
+        <strong>Notizie Ai non installa cookie di profilazione, tracciamento comportamentale o pubblicitari di terze parti.</strong>
+        Le statistiche di traffico sono raccolte esclusivamente in forma aggregata e anonima tramite
+        <em>Cloudflare Web Analytics</em> (tecnologia <em>cookieless</em>).
+      </p>
+      <p>
+        Qualora in futuro venissero introdotti servizi di terze parti che utilizzano cookie non tecnici (es. pubblicità o
+        analitica di profilazione), la loro attivazione sarà preventivamente subordinata al consenso esplicito dell'utente
+        tramite apposito banner conforme alle linee guida del Garante.
+      </p>
+
+      <h2>4. Gestione tramite Browser</h2>
+      <p>
+        L'utente può in qualsiasi momento verificare, bloccare o eliminare cookie e dati di archiviazione locale dalle
+        impostazioni del proprio browser web (Chrome, Firefox, Safari, Edge).
+      </p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p><strong>Notizie Ai</strong> — Progetto sperimentale di rassegna AI automatizzata (non costituisce testata giornalistica ex L. 62/2001).</p>
+      </div>
+      <nav class="footer-links" aria-label="Link legali e informativi">
+        <a href="/chi-siamo">Chi siamo</a>
+        <a href="/contatti">Contatti</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/cookie">Cookie</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('theme-toggle');
+      const icon = document.getElementById('theme-icon');
+      const label = document.getElementById('theme-label');
+      function apply(t) {
+        document.documentElement.setAttribute('data-theme', t);
+        icon.textContent = t === 'dark' ? '☀' : '☾';
+        label.textContent = t === 'dark' ? 'Chiaro' : 'Scuro';
+      }
+      const saved = localStorage.getItem('daily-ai-theme');
+      const prefDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      apply(saved || (prefDark ? 'dark' : 'light'));
+      btn.addEventListener('click', () => {
+        const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        apply(next);
+        localStorage.setItem('daily-ai-theme', next);
+      });
+    })();
+  </script>
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a4f1270f228148b2b80f670c51e6032a"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
