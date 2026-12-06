@@ -233,6 +233,7 @@ a {
 }
 
 .brand-title {
+  margin: 0;
   display: inline-flex;
   align-items: baseline;
   gap: 10px;

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Notizie Ai — Notizie aggiornate sulla Ai</title>
+    <link>https://notizie-ai.pages.dev/</link>
+    <description>Rassegna tecnica italiana su modelli, framework, server MCP, GitHub Releases e ricerca AI.</description>
+    <language>it-IT</language>
+    <lastBuildDate>Sun, 06 Dec 2026 10:31:52 +0000</lastBuildDate>
+    <atom:link href="https://notizie-ai.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Datasette Agent: assistente AI per analisi dati SQLite</title>
+      <link>https://simonwillison.net/2026/Dec/5/datasette-agent/</link>
+      <guid isPermaLink="false">simon-willison-d4fb9c8fcb1a</guid>
+      <pubDate>Sat, 05 Dec 2026 23:57:34 +0000</pubDate>
+      <category>Strumenti</category>
+      <description>Rilasciato Datasette Agent, un assistente basato su intelligenza artificiale integrato nell&apos;ecosistema Datasette per esplorare e interrogare database SQLite. Lo strumento supporta la generazione di grafici e annotazioni contestuali guidate da prompt testuali. Impatto tecnico: Semplifica l&apos;analisi esplorativa e la visualizzazione di database SQLite locali tramite interfacce conversazionali.</description>
+    </item>
+    <item>
+      <title>Rilasciato datasette-llm 0.2a0 con supporto comandi LLM</title>
+      <link>https://simonwillison.net/2026/Dec/5/datasette-llm/</link>
+      <guid isPermaLink="false">simon-willison-9897c82c3711</guid>
+      <pubDate>Sat, 05 Dec 2026 23:12:52 +0000</pubDate>
+      <category>Framework</category>
+      <description>Disponibile la versione 0.2a0 del pacchetto datasette-llm, che introduce un sotto-comando CLI integrato per gestire i modelli linguistici direttamente in Datasette. L&apos;aggiornamento semplifica la configurazione delle API key e l&apos;esecuzione di comandi LLM tramite toolchain standard. Impatto tecnico: Migliora l&apos;interoperabilità tra gli strumenti di gestione dati Datasette e i modelli linguistici tramite riga di comando.</description>
+    </item>
+    <item>
+      <title>OpenAI e Anthropic segnalano vulnerabilità nella crittografia</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</link>
+      <guid isPermaLink="false">the-verge-5eba77a44ffc</guid>
+      <pubDate>Sat, 05 Dec 2026 19:49:32 +0000</pubDate>
+      <category>Industria</category>
+      <description>OpenAI e Anthropic hanno pubblicato una dichiarazione congiunta in cui rivelano di aver identificato debolezze strutturali nella matematica alla base di alcuni sistemi crittografici internet. Le vulnerabilità, scoperte durante i test su modelli di frontiera, sono state notificate al governo statunitense. Impatto tecnico: Evidenzia la necessità di accelerare la transizione verso standard crittografici post-quantistici.</description>
+    </item>
+    <item>
+      <title>Sakana AI introduce HilbNets, framework di deep learning geometrico</title>
+      <link>https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/</link>
+      <guid isPermaLink="false">marktechpost-7fe211187827</guid>
+      <pubDate>Sat, 05 Dec 2026 15:18:20 +0000</pubDate>
+      <category>Ricerca</category>
+      <description>Sakana AI e diverse università hanno presentato HilbNets, un framework geometrico in cui ogni nodo della rete può trasportare un&apos;intera funzione. Il modello unifica approcci precedenti come GCN e reti a fascio, supportato da prove formali di convergenza. Impatto tecnico: Offre una rappresentazione matematica unificata per il deep learning su domini non euclidei complessi.</description>
+    </item>
+    <item>
+      <title>Mistral AI rilascia Crashtral, modello di simulazione impatti da 1.5B</title>
+      <link>https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/</link>
+      <guid isPermaLink="false">marktechpost-b7ff2bd36237</guid>
+      <pubDate>Fri, 04 Dec 2026 16:37:31 +0000</pubDate>
+      <category>Modelli</category>
+      <description>Mistral AI ha presentato Crashtral, un modello di fondazione fisico da 1.5 miliardi di parametri per prevedere deformazioni e tensioni in test di crash automobilistici. I pesi aperti saranno disponibili su Hugging Face a gennaio, riducendo drasticamente il numero di simulazioni necessarie. Impatto tecnico: Accelera i test di ingegneria meccanica riducendo il fabbisogno di costose simulazioni numeriche tradizionali.</description>
+    </item>
+    <item>
+      <title>Alibaba rilascia Qwen4-35B-A3B: MoE con contesto a 1 milione di token</title>
+      <link>https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/</link>
+      <guid isPermaLink="false">marktechpost-cca91603ca95</guid>
+      <pubDate>Fri, 04 Dec 2026 10:50:28 +0000</pubDate>
+      <category>Modelli</category>
+      <description>Alibaba ha rilasciato Qwen4-35B-A3B, un modello Mixture-of-Experts con licenza Apache 2.0 dotato di 3 miliardi di parametri attivi e input multimodali per testo, immagini e video. Il modello gestisce nativamente contesti fino a 1 milione di token. Impatto tecnico: Fornisce un&apos;architettura MoE open-weight ad alta efficienza per l&apos;elaborazione di contesti ultra-lunghi e dati multimodali.</description>
+    </item>
+    <item>
+      <title>Rilascio di Qwen 4: intelligenza avanzata ottimizzata per dispositivi edge</title>
+      <link>https://huggingface.co/blog/qwen4</link>
+      <guid isPermaLink="false">hugging-face-5eca8860eaeb</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Modelli</category>
+      <description>Qwen 4 porta capacità di calcolo all&apos;avanguardia direttamente su dispositivi mobili e hardware edge. Il modello garantisce prestazioni elevate riducendo al minimo i requisiti di memoria e latenza. Impatto tecnico: Permette agli sviluppatori di implementare capacità di ragionamento complesse localmente su hardware con risorse limitate.</description>
+    </item>
+    <item>
+      <title>Molmo 3: modello vision-language aperto con comprensione 3D nativa</title>
+      <link>https://huggingface.co/blog/allenai/molmo3</link>
+      <guid isPermaLink="false">hugging-face-c86dc9c84cf7</guid>
+      <pubDate>Thu, 03 Dec 2026 15:55:32 +0000</pubDate>
+      <category>Modelli</category>
+      <description>Il nuovo modello open vision-language Molmo 3 introduce capacità avanzate di comprensione spaziale tridimensionale e grounding visivo. Questa versione estende l&apos;interazione multimodale oltre i piani bidimensionali tradizionali. Impatto tecnico: Offre ai ricercatori un modello aperto ideale per attività di robotica e analisi spaziale complessa.</description>
+    </item>
+    <item>
+      <title>VisionPsy2: spingere i confini dei VLM sotto il miliardo di parametri</title>
+      <link>https://huggingface.co/blog/qvac/visionpsy2-blog</link>
+      <guid isPermaLink="false">hugging-face-cbe7fe7c43bf</guid>
+      <pubDate>Thu, 03 Dec 2026 05:01:31 +0000</pubDate>
+      <category>Modelli</category>
+      <description>VisionPsy2 stabilisce nuovi standard per i modelli linguistici visivi di dimensioni inferiori a un miliardo di parametri ottimizzati per l&apos;esecuzione on-device. L&apos;architettura dimostra che è possibile mantenere un&apos;alta accuratezza visiva con footprint ridotti. Impatto tecnico: Consente l&apos;adozione efficiente di VLM in contesti edge dove il consumo energetico e la memoria sono critici.</description>
+    </item>
+    <item>
+      <title>EVA-Bench si espande al multilingue: analisi dei benchmark AI</title>
+      <link>https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual</link>
+      <guid isPermaLink="false">hugging-face-02e2ad919a21</guid>
+      <pubDate>Wed, 02 Dec 2026 15:06:47 +0000</pubDate>
+      <category>Strumenti</category>
+      <description>Il framework di valutazione EVA-Bench introduce il supporto multilingue completo per analizzare i limiti dei modelli linguistici oltre il dataset in lingua inglese. L&apos;analisi evidenzia discrepanze significative nelle prestazioni di ragionamento tra diverse lingue. Impatto tecnico: Fornisce un framework rigoroso per valutare la vera generalizzazione linguistica dei modelli di frontiera.</description>
+    </item>
+    <item>
+      <title>Voice Code Bench integrato nella Open ASR Leaderboard</title>
+      <link>https://huggingface.co/blog/voice-code-bench</link>
+      <guid isPermaLink="false">hugging-face-8fe571ad384e</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Strumenti</category>
+      <description>Il benchmark Voice Code Bench entra ufficialmente a far parte della Open ASR Leaderboard, focalizzandosi sul riconoscimento vocale applicato al codice sorgente. Questo strumento misura l&apos;accuratezza dei modelli di trascrizione con terminologia tecnica. Impatto tecnico: Migliora la valutazione dei sistemi di speech-to-text focalizzandosi sui linguaggi di programmazione e termini tecnici.</description>
+    </item>
+    <item>
+      <title>CellGemma: predizione delle risposte cellulari per la ricerca oncologica</title>
+      <link>https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/</link>
+      <guid isPermaLink="false">deepmind-44bff40c9fe9</guid>
+      <pubDate>Tue, 01 Dec 2026 17:01:46 +0000</pubDate>
+      <category>Modelli</category>
+      <description>Google DeepMind rilascia CellGemma, un modello specializzato nella previsione delle risposte biologiche cellulari per accelerare la ricerca sul cancro. Lo strumento elabora dati complessi per simulare interazioni molecolari e farmacologiche. Impatto tecnico: Fornisce ai ricercatori biomedici un sistema basato su machine learning per orientare gli esperimenti di laboratorio.</description>
+    </item>
+  </channel>
+</rss>

@@ -30,6 +30,12 @@ ARTICLES_PATH = DATA_DIR / "articles.json"
 SEEN_IDS_PATH = DATA_DIR / "seen_ids.json"
 RELEASES_PATH = DATA_DIR / "releases.json"
 META_PATH = DATA_DIR / "meta.json"
+INDEX_PATH = ROOT_DIR / "index.html"
+SITEMAP_PATH = ROOT_DIR / "sitemap.xml"
+FEED_PATH = ROOT_DIR / "feed.xml"
+
+SITE_URL = "https://notizie-ai.pages.dev"
+SITE_NAME = "Notizie Ai"
 
 USER_AGENT = "DailyAiBot/1.0 (+https://github.com/Luciogit26/daily-ai)"
 HTTP_TIMEOUT = 15
@@ -568,12 +574,214 @@ def update_github_releases() -> int:
     return updated_count
 
 
+def xml_escape(text: str) -> str:
+    return (
+        str(text or "")
+        .replace("&", "&amp;")
+        .replace("<", "&lt;")
+        .replace(">", "&gt;")
+        .replace('"', "&quot;")
+        .replace("'", "&apos;")
+    )
+
+
+def iso_to_rfc2822(iso_str: str) -> str:
+    try:
+        dt = datetime.fromisoformat(iso_str.replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return email.utils.format_datetime(dt.astimezone(timezone.utc))
+    except Exception:
+        return email.utils.format_datetime(datetime.now(timezone.utc))
+
+
+def sync_seo_artifacts(now_iso: str) -> None:
+    """
+    Aggiorna sitemap.xml, feed.xml e inietta in index.html:
+    - Dati strutturati Schema.org JSON-LD (WebSite, Organization, CollectionPage, ItemList)
+    - HTML pre-renderizzato degli articoli per indicizzazione immediata da parte di Googlebot
+    """
+    articles: list[dict[str, Any]] = load_json(ARTICLES_PATH, [])
+    articles = sorted(
+        [a for a in articles if a and a.get("title") and a.get("published_at")],
+        key=lambda a: a.get("published_at", ""),
+        reverse=True,
+    )
+
+    # 1. sitemap.xml
+    lastmod = now_iso[:10]
+    sitemap_xml = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        "  <url>\n"
+        f"    <loc>{SITE_URL}/</loc>\n"
+        f"    <lastmod>{lastmod}</lastmod>\n"
+        "    <changefreq>hourly</changefreq>\n"
+        "    <priority>1.0</priority>\n"
+        "  </url>\n"
+        "  <url>\n"
+        f"    <loc>{SITE_URL}/feed.xml</loc>\n"
+        f"    <lastmod>{lastmod}</lastmod>\n"
+        "    <changefreq>hourly</changefreq>\n"
+        "    <priority>0.6</priority>\n"
+        "  </url>\n"
+        "</urlset>\n"
+    )
+    SITEMAP_PATH.write_text(sitemap_xml, encoding="utf-8")
+
+    # 2. feed.xml (RSS 2.0)
+    rss_items: list[str] = []
+    for item in articles[:20]:
+        desc = f"{item.get('summary', '')} Impatto tecnico: {item.get('technical_takeaway', '')}".strip()
+        rss_items.append(
+            "    <item>\n"
+            f"      <title>{xml_escape(item.get('title', ''))}</title>\n"
+            f"      <link>{xml_escape(item.get('source_url', SITE_URL))}</link>\n"
+            f"      <guid isPermaLink=\"false\">{xml_escape(item.get('id', ''))}</guid>\n"
+            f"      <pubDate>{iso_to_rfc2822(item.get('published_at', now_iso))}</pubDate>\n"
+            f"      <category>{xml_escape(item.get('category', 'AI'))}</category>\n"
+            f"      <description>{xml_escape(desc)}</description>\n"
+            "    </item>"
+        )
+    feed_xml = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n'
+        "  <channel>\n"
+        f"    <title>{SITE_NAME} — Notizie aggiornate sulla Ai</title>\n"
+        f"    <link>{SITE_URL}/</link>\n"
+        "    <description>Rassegna tecnica italiana su modelli, framework, server MCP, GitHub Releases e ricerca AI.</description>\n"
+        "    <language>it-IT</language>\n"
+        f"    <lastBuildDate>{iso_to_rfc2822(now_iso)}</lastBuildDate>\n"
+        f'    <atom:link href="{SITE_URL}/feed.xml" rel="self" type="application/rss+xml" />\n'
+        + "\n".join(rss_items)
+        + "\n  </channel>\n"
+        "</rss>\n"
+    )
+    FEED_PATH.write_text(feed_xml, encoding="utf-8")
+
+    # 3. Aggiornamento JSON-LD e pre-render SSR in index.html
+    if not INDEX_PATH.exists():
+        return
+    index_html = INDEX_PATH.read_text(encoding="utf-8")
+
+    item_list_elements = []
+    for idx, item in enumerate(articles[:25], start=1):
+        item_list_elements.append(
+            {
+                "@type": "ListItem",
+                "position": idx,
+                "item": {
+                    "@type": "NewsArticle",
+                    "headline": item.get("title", ""),
+                    "description": item.get("summary", ""),
+                    "datePublished": item.get("published_at", now_iso),
+                    "inLanguage": "it-IT",
+                    "articleSection": item.get("category", "AI"),
+                    "url": item.get("source_url", f"{SITE_URL}/"),
+                    "publisher": {
+                        "@type": "Organization",
+                        "name": item.get("source_name", SITE_NAME),
+                    },
+                },
+            }
+        )
+
+    jsonld_obj = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebSite",
+                "@id": f"{SITE_URL}/#website",
+                "url": f"{SITE_URL}/",
+                "name": SITE_NAME,
+                "description": "Notizie tecniche aggiornate ogni 12 ore su intelligenza artificiale, modelli, framework, server MCP e ricerca.",
+                "inLanguage": "it-IT",
+            },
+            {
+                "@type": "Organization",
+                "@id": f"{SITE_URL}/#organization",
+                "name": SITE_NAME,
+                "url": f"{SITE_URL}/",
+                "logo": {
+                    "@type": "ImageObject",
+                    "url": f"{SITE_URL}/assets/og-cover.png",
+                    "width": 1200,
+                    "height": 630,
+                },
+            },
+            {
+                "@type": "CollectionPage",
+                "@id": f"{SITE_URL}/#webpage",
+                "url": f"{SITE_URL}/",
+                "name": "Notizie AI oggi — Modelli, Framework, MCP e Ricerca",
+                "isPartOf": {"@id": f"{SITE_URL}/#website"},
+                "dateModified": now_iso,
+                "inLanguage": "it-IT",
+                "mainEntity": {
+                    "@type": "ItemList",
+                    "numberOfItems": len(item_list_elements),
+                    "itemListElement": item_list_elements,
+                },
+            },
+        ],
+    }
+
+    jsonld_block = (
+        "<!-- SEO_JSONLD_START -->\n"
+        '  <script type="application/ld+json">\n'
+        + json.dumps(jsonld_obj, ensure_ascii=False, indent=2)
+        + "\n  </script>\n"
+        "  <!-- SEO_JSONLD_END -->"
+    )
+    index_html = re.sub(
+        r"<!-- SEO_JSONLD_START -->.*?<!-- SEO_JSONLD_END -->",
+        lambda _: jsonld_block,
+        index_html,
+        flags=re.DOTALL,
+    )
+
+    ssr_cards: list[str] = []
+    for item in articles[:15]:
+        title = html.escape(item.get("title", ""))
+        summary = html.escape(item.get("summary", ""))
+        takeaway = html.escape(item.get("technical_takeaway", ""))
+        cat = html.escape(item.get("category", "AI"))
+        src_name = html.escape(item.get("source_name", ""))
+        src_url = html.escape(item.get("source_url", f"{SITE_URL}/"))
+        pub = html.escape(item.get("published_at", "")[:10])
+        ssr_cards.append(
+            f'            <article class="archive-card">\n'
+            f'              <div class="archive-card-top"><span class="category-badge" data-cat="{cat}">{cat}</span><time class="article-date">{pub}</time></div>\n'
+            f'              <h3 class="archive-title"><a href="{src_url}" target="_blank" rel="noopener noreferrer">{title}</a></h3>\n'
+            f'              <p class="archive-summary">{summary}</p>\n'
+            f'              <div class="takeaway-box"><span class="takeaway-label">Impatto Tecnico</span>{takeaway}</div>\n'
+            f'              <div class="card-footer"><span class="source-meta"><span class="source-name">{src_name}</span></span><a class="read-link" href="{src_url}" target="_blank" rel="noopener noreferrer">Fonte →</a></div>\n'
+            f"            </article>"
+        )
+
+    ssr_block = (
+        "<!-- SEO_SSR_START -->\n"
+        + "\n".join(ssr_cards)
+        + "\n            <!-- SEO_SSR_END -->"
+    )
+    index_html = re.sub(
+        r"<!-- SEO_SSR_START -->.*?<!-- SEO_SSR_END -->",
+        lambda _: ssr_block,
+        index_html,
+        flags=re.DOTALL,
+    )
+    INDEX_PATH.write_text(index_html, encoding="utf-8")
+    print(f"[SEO] Aggiornati sitemap.xml, feed.xml e pre-render JSON-LD/HTML ({len(articles[:15])} articoli).")
+
+
 def main() -> int:
     load_env_file()
     print("=== Daily Ai: avvio ciclo di aggiornamento ===")
     new_articles = update_articles()
     new_releases = update_github_releases()
-    save_json(META_PATH, {"last_updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")})
+    now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    save_json(META_PATH, {"last_updated": now_iso})
+    sync_seo_artifacts(now_iso)
     print(f"=== Completato: +{new_articles} articoli, +{new_releases} nuove release ===")
     return 0
 
