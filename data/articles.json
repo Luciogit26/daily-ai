@@ -1,5 +1,65 @@
 [
   {
+    "id": "simon-willison-d4fb9c8fcb1a",
+    "published_at": "2026-12-05T23:57:34Z",
+    "title": "Datasette Agent: assistente AI per analisi dati SQLite",
+    "category": "Strumenti",
+    "summary": "Rilasciato Datasette Agent, un assistente basato su intelligenza artificiale integrato nell'ecosistema Datasette per esplorare e interrogare database SQLite. Lo strumento supporta la generazione di grafici e annotazioni contestuali guidate da prompt testuali.",
+    "technical_takeaway": "Semplifica l'analisi esplorativa e la visualizzazione di database SQLite locali tramite interfacce conversazionali.",
+    "source_name": "Simon Willison",
+    "source_url": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
+  },
+  {
+    "id": "simon-willison-9897c82c3711",
+    "published_at": "2026-12-05T23:12:52Z",
+    "title": "Rilasciato datasette-llm 0.2a0 con supporto comandi LLM",
+    "category": "Framework",
+    "summary": "Disponibile la versione 0.2a0 del pacchetto datasette-llm, che introduce un sotto-comando CLI integrato per gestire i modelli linguistici direttamente in Datasette. L'aggiornamento semplifica la configurazione delle API key e l'esecuzione di comandi LLM tramite toolchain standard.",
+    "technical_takeaway": "Migliora l'interoperabilità tra gli strumenti di gestione dati Datasette e i modelli linguistici tramite riga di comando.",
+    "source_name": "Simon Willison",
+    "source_url": "https://simonwillison.net/2026/Dec/5/datasette-llm/"
+  },
+  {
+    "id": "the-verge-5eba77a44ffc",
+    "published_at": "2026-12-05T19:49:32Z",
+    "title": "OpenAI e Anthropic segnalano vulnerabilità nella crittografia",
+    "category": "Industria",
+    "summary": "OpenAI e Anthropic hanno pubblicato una dichiarazione congiunta in cui rivelano di aver identificato debolezze strutturali nella matematica alla base di alcuni sistemi crittografici internet. Le vulnerabilità, scoperte durante i test su modelli di frontiera, sono state notificate al governo statunitense.",
+    "technical_takeaway": "Evidenzia la necessità di accelerare la transizione verso standard crittografici post-quantistici.",
+    "source_name": "The Verge",
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+  },
+  {
+    "id": "marktechpost-7fe211187827",
+    "published_at": "2026-12-05T15:18:20Z",
+    "title": "Sakana AI introduce HilbNets, framework di deep learning geometrico",
+    "category": "Ricerca",
+    "summary": "Sakana AI e diverse università hanno presentato HilbNets, un framework geometrico in cui ogni nodo della rete può trasportare un'intera funzione. Il modello unifica approcci precedenti come GCN e reti a fascio, supportato da prove formali di convergenza.",
+    "technical_takeaway": "Offre una rappresentazione matematica unificata per il deep learning su domini non euclidei complessi.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/"
+  },
+  {
+    "id": "marktechpost-b7ff2bd36237",
+    "published_at": "2026-12-04T16:37:31Z",
+    "title": "Mistral AI rilascia Crashtral, modello di simulazione impatti da 1.5B",
+    "category": "Modelli",
+    "summary": "Mistral AI ha presentato Crashtral, un modello di fondazione fisico da 1.5 miliardi di parametri per prevedere deformazioni e tensioni in test di crash automobilistici. I pesi aperti saranno disponibili su Hugging Face a gennaio, riducendo drasticamente il numero di simulazioni necessarie.",
+    "technical_takeaway": "Accelera i test di ingegneria meccanica riducendo il fabbisogno di costose simulazioni numeriche tradizionali.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/"
+  },
+  {
+    "id": "marktechpost-cca91603ca95",
+    "published_at": "2026-12-04T10:50:28Z",
+    "title": "Alibaba rilascia Qwen4-35B-A3B: MoE con contesto a 1 milione di token",
+    "category": "Modelli",
+    "summary": "Alibaba ha rilasciato Qwen4-35B-A3B, un modello Mixture-of-Experts con licenza Apache 2.0 dotato di 3 miliardi di parametri attivi e input multimodali per testo, immagini e video. Il modello gestisce nativamente contesti fino a 1 milione di token.",
+    "technical_takeaway": "Fornisce un'architettura MoE open-weight ad alta efficienza per l'elaborazione di contesti ultra-lunghi e dati multimodali.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/"
+  },
+  {
     "id": "hugging-face-5eca8860eaeb",
     "published_at": "2026-12-04T00:00:00Z",
     "title": "Rilascio di Qwen 4: intelligenza avanzata ottimizzata per dispositivi edge",
