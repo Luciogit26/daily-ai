@@ -1,5 +1,75 @@
 [
   {
+    "id": "marktechpost-ea4a2ae9babf",
+    "published_at": "2026-12-06T04:15:25Z",
+    "title": "Amazon rilascia Chronos-3: modello di serie storiche fino a 1.5B",
+    "category": "Modelli",
+    "summary": "Amazon ha rilasciato Chronos-3, una famiglia di modelli open source su licenza Apache 2.0 per l'analisi e la previsione di serie storiche con parametri da 25M a 1.5B. Supporta previsioni zero-shot con una finestra di contesto di 32K token e consente il controllo tramite annotazioni testuali esplicite.",
+    "technical_takeaway": "Permette di integrare variabili contestuali testuali direttamente nei flussi di forecasting di serie storiche senza retraining.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/"
+  },
+  {
+    "id": "marktechpost-4cf2f9692769",
+    "published_at": "2026-12-04T08:17:08Z",
+    "title": "Google AI presenta MedGemma 2: modello medico open con tool calling",
+    "category": "Modelli",
+    "summary": "Google ha rilasciato MedGemma 2, un modello medico open-weight basato sull'architettura Gemma 4. La variante MoE da 26B ottiene ottimi punteggi su MedAgentBench, mentre la versione E4B è ottimizzata per l'esecuzione locale e offline su dispositivi edge.",
+    "technical_takeaway": "Offre capacità di tool calling avanzate per il settore medicale con opzioni di deployment locale su hardware limitato.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/"
+  },
+  {
+    "id": "marktechpost-823c13df1d04",
+    "published_at": "2026-12-04T05:28:03Z",
+    "title": "MiniMax M4: MoE open-weight da 2.74T ottimizzato per i limiti hardware",
+    "category": "Modelli",
+    "summary": "MiniMax ha pubblicato M4, un Mixture-of-Experts open-weight da 2.74 trilioni di parametri totali con 66B parametri attivi e contesto a 1 milione di token. Sfrutta l'offloading della cache KV su SSD per ridurre i costi di inferenza e gestire contesti estesi.",
+    "technical_takeaway": "Riduce i colli di bottiglia della VRAM memorizzando la KV cache su storage a stato solido per carichi di lavoro a contesto lunghi.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/"
+  },
+  {
+    "id": "marktechpost-26935b3c2ed4",
+    "published_at": "2026-12-03T16:11:33Z",
+    "title": "NVIDIA rilascia CodonFM 5B, modello open per sequenze RNA a livello di codone",
+    "category": "Modelli",
+    "summary": "NVIDIA ha introdotto CodonFM 5B e 5B-CDWT, due modelli open-weight da 4.85 miliardi di parametri specializzati nella progettazione di mRNA e nello scoring di varianti genetiche. I modelli operano a livello di codone per ottimizzare la sintesi e l'analisi biologica.",
+    "technical_takeaway": "Fornisce ai ricercatori bioinformatici un modello fondazionale open per compiti di ingegneria dell'RNA e previsione di varianti.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model/"
+  },
+  {
+    "id": "marktechpost-ec3e62858cea",
+    "published_at": "2026-12-03T08:52:35Z",
+    "title": "NVIDIA rilascia Kumo Engine per l'addestramento di GNN su database relazionali",
+    "category": "Strumenti",
+    "summary": "Kumo Engine, sviluppato in Python e Rust con licenza Apache 2.0 da NVIDIA, converte tabelle relazionali in grafi su disco. Il sistema campiona vicinati temporali corretti tramite NVMe per consentire l'addestramento efficiente di Graph Neural Networks su dataset aziendali massivi.",
+    "technical_takeaway": "Elimina la necessità di materializzare interi grafi in memoria per l'addestramento di GNN su grandi database relazionali.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/"
+  },
+  {
+    "id": "ars-technica-ace6b6732f4a",
+    "published_at": "2026-12-02T19:21:36Z",
+    "title": "Google annuncia Gemini 4 Live e Live Translate con latenza ridotta",
+    "category": "Modelli",
+    "summary": "Google ha integrato i modelli Gemini 4 nei servizi vocali Live e Live Translate, introducendo un significativo incremento delle prestazioni in termini di velocità. L'aggiornamento riduce la latenza nelle conversazioni multilingua in tempo reale.",
+    "technical_takeaway": "Migliora la reattività dei sistemi di traduzione vocale end-to-end per applicazioni di assistente conversazionale.",
+    "source_name": "Ars Technica",
+    "source_url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
+  },
+  {
+    "id": "ars-technica-47caaf12ea23",
+    "published_at": "2026-12-01T19:17:08Z",
+    "title": "Analisi tecnica del nuovo algoritmo di crittografia di Anthropic",
+    "category": "Ricerca",
+    "summary": "Un'analisi approfondita del recente paper di Anthropic sulla crittografia applicata ai modelli di IA esamina i limiti pratici dell'algoritmo proposto. Nonostante l'attuale impraticabilità computazionale, lo studio evidenzia nuove direzioni teoriche per la sicurezza dei dati.",
+    "technical_takeaway": "Offre una prospettiva critica sui confini attuali tra sicurezza crittografica e algoritmi basati su reti neurali.",
+    "source_name": "Ars Technica",
+    "source_url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
+  },
+  {
     "id": "simon-willison-d4fb9c8fcb1a",
     "published_at": "2026-12-05T23:57:34Z",
     "title": "Datasette Agent: assistente AI per analisi dati SQLite",
