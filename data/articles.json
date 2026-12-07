@@ -1,5 +1,15 @@
 [
   {
+    "id": "interconnects-a379ec2597bb",
+    "published_at": "2026-10-20T17:04:21Z",
+    "title": "Rilasci open artifact e nuovi controlli normativi IA in USA e Cina",
+    "category": "Industria",
+    "summary": "Analisi dei recenti rilasci di modelli open source tra cui DeepSeek V4.1 Flash e panoramica sui nuovi quadri normativi adottati da Stati Uniti e Cina. Il report evidenzia la risposta dei modelli occidentali nel panorama dei pesi aperti.",
+    "technical_takeaway": "Fornisce una panoramica aggiornata sulle novità nei modelli aperti e sulle restrizioni normative da considerare nello sviluppo cross-border.",
+    "source_name": "Interconnects",
+    "source_url": "https://www.interconnects.ai/p/latest-open-artifacts-25-deepseek"
+  },
+  {
     "id": "marktechpost-ea4a2ae9babf",
     "published_at": "2026-12-06T04:15:25Z",
     "title": "Amazon rilascia Chronos-3: modello di serie storiche fino a 1.5B",
