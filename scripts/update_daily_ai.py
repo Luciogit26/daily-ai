@@ -16,6 +16,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -313,7 +314,11 @@ def call_gemini_editorial(candidates: list[dict[str, str]], api_key: str) -> lis
         return None
 
     env_model = os.environ.get("GEMINI_MODEL", "").strip()
-    models_to_try = [env_model] if env_model else ["gemini-flash-lite-latest", "gemini-flash-latest", "gemini-3.8-flash"]
+    models_to_try = (
+        [env_model]
+        if env_model
+        else ["gemini-flash-lite-latest", "gemini-flash-latest", "gemini-3.8-flash", "gemini-3.5-flash-lite"]
+    )
 
     compact_input = [
         {
@@ -335,10 +340,10 @@ def call_gemini_editorial(candidates: list[dict[str, str]], api_key: str) -> lis
         f"- Seleziona al massimo {MAX_NEW_ARTICLES_PER_RUN} notizie migliori, bilanciando le fonti (lab ufficiali, testate tecniche, analisi indipendenti, stampa internazionale).\n"
         "Per ogni notizia accettata restituisci un oggetto JSON con questi campi esatti:\n"
         '- "id": lo stesso id ricevuto in input\n'
-        '- "title": titolo chiaro, fattuale, tradotto e scritto in italiano tecnico (max 90 caratteri)\n'
+        '- "title": titolo chiaro, fattuale, tradotto e scritto OBBLIGATORIAMENTE in italiano tecnico (max 90 caratteri, MAI lasciare in inglese)\n'
         '- "category": una sola tra "Modelli", "Framework", "Strumenti", "Ricerca", "Industria"\n'
-        '- "summary": sintesi tecnica in italiano (2-3 frasi, concreta, zero enfasi pubblicitaria)\n'
-        '- "technical_takeaway": impatto pratico per sviluppatori o ricercatori in 1 frase in italiano\n'
+        '- "summary": sintesi tecnica OBBLIGATORIAMENTE in italiano (2-3 frasi, concreta, zero enfasi pubblicitaria)\n'
+        '- "technical_takeaway": impatto pratico per sviluppatori o ricercatori in 1 frase OBBLIGATORIAMENTE in italiano\n'
         "Restituisci ESCLUSIVAMENTE un array JSON valido (anche [] se nessuno passa il filtro).\n\n"
         f"CANDIDATI:\n{json.dumps(compact_input, ensure_ascii=False)}"
     )
@@ -353,25 +358,30 @@ def call_gemini_editorial(candidates: list[dict[str, str]], api_key: str) -> lis
 
     last_err: Exception | None = None
     body: dict[str, Any] | None = None
-    for model in models_to_try:
-        endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={urllib.parse.quote(api_key)}"
-        req = urllib.request.Request(
-            endpoint,
-            data=json.dumps(payload).encode("utf-8"),
-            headers={"Content-Type": "application/json", "User-Agent": USER_AGENT},
-            method="POST",
-        )
-        try:
-            with urllib.request.urlopen(req, timeout=45) as resp:
-                body = json.loads(resp.read().decode("utf-8"))
-            print(f"[AI] Redazione Gemini completata con modello: {model}")
+    for attempt in range(2):
+        for model in models_to_try:
+            endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={urllib.parse.quote(api_key)}"
+            req = urllib.request.Request(
+                endpoint,
+                data=json.dumps(payload).encode("utf-8"),
+                headers={"Content-Type": "application/json", "User-Agent": USER_AGENT},
+                method="POST",
+            )
+            try:
+                with urllib.request.urlopen(req, timeout=45) as resp:
+                    body = json.loads(resp.read().decode("utf-8"))
+                print(f"[AI] Redazione Gemini completata con modello: {model}")
+                break
+            except Exception as exc:
+                last_err = exc
+                print(f"[WARN] Modello {model} fallito ({exc}), provo successivo...")
+        if body is not None:
             break
-        except Exception as exc:
-            last_err = exc
-            print(f"[WARN] Modello {model} fallito ({exc}), provo successivo...")
+        if attempt == 0:
+            time.sleep(4)
 
     if body is None:
-        print(f"[WARN] Gemini API non disponibile ({last_err}); attivo fallback euristico.")
+        print(f"[WARN] Gemini API non disponibile ({last_err}); salto pubblicazione per evitare articoli non tradotti.")
         return None
 
     try:
@@ -474,9 +484,14 @@ def update_articles() -> int:
     batch = candidates[:20]
 
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
-    new_articles = call_gemini_editorial(batch, api_key) if api_key else None
+    if not api_key:
+        print("[WARN] GEMINI_API_KEY non configurata: salto pubblicazione per garantire articoli solo in italiano.")
+        return 0
+
+    new_articles = call_gemini_editorial(batch, api_key)
     if new_articles is None:
-        new_articles = build_heuristic_articles(batch)
+        print("[INFO] Ciclo saltato senza segnare gli ID come letti: verrà ritentato al prossimo aggiornamento.")
+        return 0
 
     if not new_articles:
         print("[INFO] Nessun candidato ha superato il filtro editoriale.")

@@ -5,8 +5,40 @@
     <link>https://notizie-ai.pages.dev/</link>
     <description>Rassegna tecnica italiana su modelli, framework, server MCP, GitHub Releases e ricerca AI.</description>
     <language>it-IT</language>
-    <lastBuildDate>Sun, 06 Dec 2026 10:31:52 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 10:10:31 +0000</lastBuildDate>
     <atom:link href="https://notizie-ai.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Rilascio dei modelli di speech-to-text Cohere Transcribe 2 in open source</title>
+      <link>https://simonwillison.net/2026/Dec/7/transcribe-2/</link>
+      <guid isPermaLink="false">simon-willison-792d36ecd750</guid>
+      <pubDate>Mon, 07 Dec 2026 21:46:56 +0000</pubDate>
+      <category>Modelli</category>
+      <description>Cohere ha rilasciato la famiglia di modelli di riconoscimento vocale Transcribe 2 sotto licenza Apache 2.0, che include una variante standard e una versione &apos;nano&apos; più leggera. I modelli offrono prestazioni elevate e sono integrabili in applicazioni di trascrizione live. Impatto tecnico: Gli sviluppatori possono integrare modelli di trascrizione vocale open-source ad alte prestazioni con requisiti di memoria ridotti.</description>
+    </item>
+    <item>
+      <title>Nvidia, Microsoft e OpenAI definiscono nuovi standard per gli agenti AI</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect</link>
+      <guid isPermaLink="false">the-verge-f3ce020785b1</guid>
+      <pubDate>Mon, 07 Dec 2026 18:26:12 +0000</pubDate>
+      <category>Industria</category>
+      <description>Un&apos;iniziativa congiunta tra OpenAI, Nvidia, Microsoft e Notion introduce standard di &apos;Interoperable Context&apos;. L&apos;obiettivo è consentire la condivisione di competenze, plugin e istruzioni tra agenti di intelligenza artificiale sviluppati su piattaforme differenti. Impatto tecnico: Viene favorita l&apos;interoperabilità tra ecosistemi di agenti AI differenti attraverso standard di contesto unificati.</description>
+    </item>
+    <item>
+      <title>Rilascio di datasette-llm 0.3a0 con nuovi controlli di accesso granulari</title>
+      <link>https://simonwillison.net/2026/Dec/7/datasette-llm-2/</link>
+      <guid isPermaLink="false">simon-willison-b7a22cd67200</guid>
+      <pubDate>Mon, 07 Dec 2026 07:03:41 +0000</pubDate>
+      <category>Strumenti</category>
+      <description>La nuova versione di datasette-llm introduce permessi avanzati per la gestione dei modelli LLM. Gli amministratori possono configurare modelli predefiniti e restrizioni d&apos;uso tramite interfaccia web o file di configurazione. Impatto tecnico: Permette una gestione centralizzata e tracciabile dei modelli LLM direttamente all&apos;interno dell&apos;ecosistema Datasette.</description>
+    </item>
+    <item>
+      <title>Amazon rilascia Chronos-3: modello di serie storiche fino a 1.5B</title>
+      <link>https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/</link>
+      <guid isPermaLink="false">marktechpost-ea4a2ae9babf</guid>
+      <pubDate>Sun, 06 Dec 2026 04:15:25 +0000</pubDate>
+      <category>Modelli</category>
+      <description>Amazon ha rilasciato Chronos-3, una famiglia di modelli open source su licenza Apache 2.0 per l&apos;analisi e la previsione di serie storiche con parametri da 25M a 1.5B. Supporta previsioni zero-shot con una finestra di contesto di 32K token e consente il controllo tramite annotazioni testuali esplicite. Impatto tecnico: Permette di integrare variabili contestuali testuali direttamente nei flussi di forecasting di serie storiche senza retraining.</description>
+    </item>
     <item>
       <title>Datasette Agent: assistente AI per analisi dati SQLite</title>
       <link>https://simonwillison.net/2026/Dec/5/datasette-agent/</link>
@@ -56,12 +88,36 @@
       <description>Alibaba ha rilasciato Qwen4-35B-A3B, un modello Mixture-of-Experts con licenza Apache 2.0 dotato di 3 miliardi di parametri attivi e input multimodali per testo, immagini e video. Il modello gestisce nativamente contesti fino a 1 milione di token. Impatto tecnico: Fornisce un&apos;architettura MoE open-weight ad alta efficienza per l&apos;elaborazione di contesti ultra-lunghi e dati multimodali.</description>
     </item>
     <item>
+      <title>Google AI presenta MedGemma 2: modello medico open con tool calling</title>
+      <link>https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/</link>
+      <guid isPermaLink="false">marktechpost-4cf2f9692769</guid>
+      <pubDate>Fri, 04 Dec 2026 08:17:08 +0000</pubDate>
+      <category>Modelli</category>
+      <description>Google ha rilasciato MedGemma 2, un modello medico open-weight basato sull&apos;architettura Gemma 4. La variante MoE da 26B ottiene ottimi punteggi su MedAgentBench, mentre la versione E4B è ottimizzata per l&apos;esecuzione locale e offline su dispositivi edge. Impatto tecnico: Offre capacità di tool calling avanzate per il settore medicale con opzioni di deployment locale su hardware limitato.</description>
+    </item>
+    <item>
+      <title>MiniMax M4: MoE open-weight da 2.74T ottimizzato per i limiti hardware</title>
+      <link>https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/</link>
+      <guid isPermaLink="false">marktechpost-823c13df1d04</guid>
+      <pubDate>Fri, 04 Dec 2026 05:28:03 +0000</pubDate>
+      <category>Modelli</category>
+      <description>MiniMax ha pubblicato M4, un Mixture-of-Experts open-weight da 2.74 trilioni di parametri totali con 66B parametri attivi e contesto a 1 milione di token. Sfrutta l&apos;offloading della cache KV su SSD per ridurre i costi di inferenza e gestire contesti estesi. Impatto tecnico: Riduce i colli di bottiglia della VRAM memorizzando la KV cache su storage a stato solido per carichi di lavoro a contesto lunghi.</description>
+    </item>
+    <item>
       <title>Rilascio di Qwen 4: intelligenza avanzata ottimizzata per dispositivi edge</title>
       <link>https://huggingface.co/blog/qwen4</link>
       <guid isPermaLink="false">hugging-face-5eca8860eaeb</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Modelli</category>
       <description>Qwen 4 porta capacità di calcolo all&apos;avanguardia direttamente su dispositivi mobili e hardware edge. Il modello garantisce prestazioni elevate riducendo al minimo i requisiti di memoria e latenza. Impatto tecnico: Permette agli sviluppatori di implementare capacità di ragionamento complesse localmente su hardware con risorse limitate.</description>
+    </item>
+    <item>
+      <title>NVIDIA rilascia CodonFM 5B, modello open per sequenze RNA a livello di codone</title>
+      <link>https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model/</link>
+      <guid isPermaLink="false">marktechpost-26935b3c2ed4</guid>
+      <pubDate>Thu, 03 Dec 2026 16:11:33 +0000</pubDate>
+      <category>Modelli</category>
+      <description>NVIDIA ha introdotto CodonFM 5B e 5B-CDWT, due modelli open-weight da 4.85 miliardi di parametri specializzati nella progettazione di mRNA e nello scoring di varianti genetiche. I modelli operano a livello di codone per ottimizzare la sintesi e l&apos;analisi biologica. Impatto tecnico: Fornisce ai ricercatori bioinformatici un modello fondazionale open per compiti di ingegneria dell&apos;RNA e previsione di varianti.</description>
     </item>
     <item>
       <title>Molmo 3: modello vision-language aperto con comprensione 3D nativa</title>
@@ -72,12 +128,28 @@
       <description>Il nuovo modello open vision-language Molmo 3 introduce capacità avanzate di comprensione spaziale tridimensionale e grounding visivo. Questa versione estende l&apos;interazione multimodale oltre i piani bidimensionali tradizionali. Impatto tecnico: Offre ai ricercatori un modello aperto ideale per attività di robotica e analisi spaziale complessa.</description>
     </item>
     <item>
+      <title>NVIDIA rilascia Kumo Engine per l&apos;addestramento di GNN su database relazionali</title>
+      <link>https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/</link>
+      <guid isPermaLink="false">marktechpost-ec3e62858cea</guid>
+      <pubDate>Thu, 03 Dec 2026 08:52:35 +0000</pubDate>
+      <category>Strumenti</category>
+      <description>Kumo Engine, sviluppato in Python e Rust con licenza Apache 2.0 da NVIDIA, converte tabelle relazionali in grafi su disco. Il sistema campiona vicinati temporali corretti tramite NVMe per consentire l&apos;addestramento efficiente di Graph Neural Networks su dataset aziendali massivi. Impatto tecnico: Elimina la necessità di materializzare interi grafi in memoria per l&apos;addestramento di GNN su grandi database relazionali.</description>
+    </item>
+    <item>
       <title>VisionPsy2: spingere i confini dei VLM sotto il miliardo di parametri</title>
       <link>https://huggingface.co/blog/qvac/visionpsy2-blog</link>
       <guid isPermaLink="false">hugging-face-cbe7fe7c43bf</guid>
       <pubDate>Thu, 03 Dec 2026 05:01:31 +0000</pubDate>
       <category>Modelli</category>
       <description>VisionPsy2 stabilisce nuovi standard per i modelli linguistici visivi di dimensioni inferiori a un miliardo di parametri ottimizzati per l&apos;esecuzione on-device. L&apos;architettura dimostra che è possibile mantenere un&apos;alta accuratezza visiva con footprint ridotti. Impatto tecnico: Consente l&apos;adozione efficiente di VLM in contesti edge dove il consumo energetico e la memoria sono critici.</description>
+    </item>
+    <item>
+      <title>Google annuncia Gemini 4 Live e Live Translate con latenza ridotta</title>
+      <link>https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/</link>
+      <guid isPermaLink="false">ars-technica-ace6b6732f4a</guid>
+      <pubDate>Wed, 02 Dec 2026 19:21:36 +0000</pubDate>
+      <category>Modelli</category>
+      <description>Google ha integrato i modelli Gemini 4 nei servizi vocali Live e Live Translate, introducendo un significativo incremento delle prestazioni in termini di velocità. L&apos;aggiornamento riduce la latenza nelle conversazioni multilingua in tempo reale. Impatto tecnico: Migliora la reattività dei sistemi di traduzione vocale end-to-end per applicazioni di assistente conversazionale.</description>
     </item>
     <item>
       <title>EVA-Bench si espande al multilingue: analisi dei benchmark AI</title>
@@ -94,14 +166,6 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <category>Strumenti</category>
       <description>Il benchmark Voice Code Bench entra ufficialmente a far parte della Open ASR Leaderboard, focalizzandosi sul riconoscimento vocale applicato al codice sorgente. Questo strumento misura l&apos;accuratezza dei modelli di trascrizione con terminologia tecnica. Impatto tecnico: Migliora la valutazione dei sistemi di speech-to-text focalizzandosi sui linguaggi di programmazione e termini tecnici.</description>
-    </item>
-    <item>
-      <title>CellGemma: predizione delle risposte cellulari per la ricerca oncologica</title>
-      <link>https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/</link>
-      <guid isPermaLink="false">deepmind-44bff40c9fe9</guid>
-      <pubDate>Tue, 01 Dec 2026 17:01:46 +0000</pubDate>
-      <category>Modelli</category>
-      <description>Google DeepMind rilascia CellGemma, un modello specializzato nella previsione delle risposte biologiche cellulari per accelerare la ricerca sul cancro. Lo strumento elabora dati complessi per simulare interazioni molecolari e farmacologiche. Impatto tecnico: Fornisce ai ricercatori biomedici un sistema basato su machine learning per orientare gli esperimenti di laboratorio.</description>
     </item>
   </channel>
 </rss>
