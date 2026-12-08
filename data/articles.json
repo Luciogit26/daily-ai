@@ -1,5 +1,85 @@
 [
   {
+    "id": "interconnects-d19a1cf9f7a4",
+    "published_at": "2026-12-07T22:01:39Z",
+    "title": "RSI's human factors",
+    "category": "Industria",
+    "summary": "How human emotions, organizations, and contributions are under-appreciated by the AI industry.",
+    "technical_takeaway": "Fonte verificata (Interconnects): verifica dettagli e documentazione nel link originale.",
+    "source_name": "Interconnects",
+    "source_url": "https://www.interconnects.ai/p/rsis-human-factors"
+  },
+  {
+    "id": "simon-willison-792d36ecd750",
+    "published_at": "2026-12-07T21:46:56Z",
+    "title": "A web app for running live transcription through Cohere Transcribe 2",
+    "category": "Modelli",
+    "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live...",
+    "technical_takeaway": "Fonte verificata (Simon Willison): verifica dettagli e documentazione nel link originale.",
+    "source_name": "Simon Willison",
+    "source_url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+  },
+  {
+    "id": "bbc-world-ff25815a2220",
+    "published_at": "2026-12-07T21:16:30Z",
+    "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+    "category": "Industria",
+    "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
+    "technical_takeaway": "Fonte verificata (BBC World): verifica dettagli e documentazione nel link originale.",
+    "source_name": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": "ars-technica-ccd3bcffa5f1",
+    "published_at": "2026-12-07T19:02:43Z",
+    "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+    "category": "Strumenti",
+    "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
+    "technical_takeaway": "Fonte verificata (Ars Technica): verifica dettagli e documentazione nel link originale.",
+    "source_name": "Ars Technica",
+    "source_url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/"
+  },
+  {
+    "id": "the-verge-f3ce020785b1",
+    "published_at": "2026-12-07T18:26:12Z",
+    "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+    "category": "Industria",
+    "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will...",
+    "technical_takeaway": "Fonte verificata (The Verge): verifica dettagli e documentazione nel link originale.",
+    "source_name": "The Verge",
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+  },
+  {
+    "id": "ars-technica-84b34043b242",
+    "published_at": "2026-12-07T17:52:54Z",
+    "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+    "category": "Industria",
+    "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+    "technical_takeaway": "Fonte verificata (Ars Technica): verifica dettagli e documentazione nel link originale.",
+    "source_name": "Ars Technica",
+    "source_url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/"
+  },
+  {
+    "id": "ars-technica-c600d248489b",
+    "published_at": "2026-12-07T14:27:44Z",
+    "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+    "category": "Industria",
+    "summary": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
+    "technical_takeaway": "Fonte verificata (Ars Technica): verifica dettagli e documentazione nel link originale.",
+    "source_name": "Ars Technica",
+    "source_url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/"
+  },
+  {
+    "id": "hugging-face-d46886757902",
+    "published_at": "2026-12-07T00:00:00Z",
+    "title": "Harness Adapters for All, Now!",
+    "category": "Industria",
+    "summary": "Harness Adapters for All, Now!",
+    "technical_takeaway": "Fonte verificata (Hugging Face): verifica dettagli e documentazione nel link originale.",
+    "source_name": "Hugging Face",
+    "source_url": "https://huggingface.co/blog/harness-adapters-for-all"
+  },
+  {
     "id": "interconnects-a379ec2597bb",
     "published_at": "2026-10-20T17:04:21Z",
     "title": "Rilasci open artifact e nuovi controlli normativi IA in USA e Cina",
