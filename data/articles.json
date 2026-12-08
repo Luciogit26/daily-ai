@@ -1,5 +1,45 @@
 [
   {
+    "id": "simon-willison-e3dbf7ec4338",
+    "published_at": "2026-12-08T22:38:00Z",
+    "title": "Porting e quantizzazione a 4 bit di modelli di speech-to-text in ONNX",
+    "category": "Strumenti",
+    "summary": "Tramite l'utilizzo di strumenti di conversione in ONNX e quantizzazione spinta a 4 bit, un modello di trascrizione vocale è stato ridotto a circa 290 MB. Tale ottimizzazione ne permette l'esecuzione efficiente e locale direttamente all'interno dei browser tramite WebAssembly.",
+    "technical_takeaway": "Ottimizzazione dei pesi e dei formati di runtime per eseguire la trascrizione audio lato client senza dipendenze cloud.",
+    "source_name": "Simon Willison",
+    "source_url": "https://simonwillison.net/2026/Dec/8/earshot/"
+  },
+  {
+    "id": "the-verge-d52ecee2b6c8",
+    "published_at": "2026-12-08T21:31:00Z",
+    "title": "Aggiornamento delle policy di sicurezza di Anthropic sulla crittografia",
+    "category": "Industria",
+    "summary": "Anthropic ha modificato le condizioni d'uso dei propri modelli Claude per inibire esplicitamente la ricerca finalizzata allo sviluppo di metodi per violare la crittografia. La decisione giunge a seguito di test empirici in cui i modelli hanno individuato vulnerabilità nei sistemi di sicurezza crittografici.",
+    "technical_takeaway": "Implementazione di guardrail mirati a prevenire l'uso di LLM nell'exploit di protocolli di sicurezza informatica.",
+    "source_name": "The Verge",
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+  },
+  {
+    "id": "hugging-face-4816f202c85e",
+    "published_at": "2026-12-08T20:06:21Z",
+    "title": "Rilascio di SPECTER3: Embeddings avanzati per ricerca scientifica e brevetti",
+    "category": "Modelli",
+    "summary": "Allen Institute ha rilasciato SPECTER3 su Hugging Face, un nuovo modello ottimizzato per la generazione di embedding focalizzati sulla letteratura scientifica e il recupero di brevetti. Il modello migliora la precisione semantica nel linking di documenti accademici e nella ricerca di prior art.",
+    "technical_takeaway": "Consente l'indicizzazione e il recupero semantico ad alta precisione di corpus documentali scientifici e brevettuali.",
+    "source_name": "Hugging Face",
+    "source_url": "https://huggingface.co/blog/allenai/specter3"
+  },
+  {
+    "id": "ars-technica-20befa488175",
+    "published_at": "2026-12-08T17:14:00Z",
+    "title": "Google rilascia Nano Banana 3 con supporto per trasparenza e livelli",
+    "category": "Modelli",
+    "summary": "Google ha annunciato il modello di generazione d'immagine Nano Banana 3, integrato nell'ecosistema Gemini con funzionalità avanzate di gestione dei livelli e trasparenza nativa. Il rilascio introduce inoltre API e interfacce per la creazione e applicazione coerente di stili custom.",
+    "technical_takeaway": "Offre agli sviluppatori un controllo grafico più granulare grazie alla gestione dei livelli nei modelli generativi visivi.",
+    "source_name": "Ars Technica",
+    "source_url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/"
+  },
+  {
     "id": "simon-willison-792d36ecd750",
     "published_at": "2026-12-07T21:46:56Z",
     "title": "Rilascio dei modelli di speech-to-text Cohere Transcribe 2 in open source",

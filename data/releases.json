@@ -5,8 +5,17 @@
     "type": "MCP",
     "tag": "@upstash/context7-mcp@4.",
     "description": "Server MCP che fornisce documentazione aggiornata e versionata delle librerie direttamente nel prompt.",
-    "url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.7",
-    "updated_at": "2026-12-07T09:59:23Z"
+    "url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.8",
+    "updated_at": "2026-12-08T12:45:01Z"
+  },
+  {
+    "id": "gh-8d5490de58c1",
+    "name": "vllm-project/vllm",
+    "type": "Release",
+    "tag": "v0.35.0",
+    "description": "Motore di inferenza ad alto throughput: aggiunto supporto FP4 nativo e caching prefissi distribuito.",
+    "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+    "updated_at": "2026-12-08T11:07:57Z"
   },
   {
     "id": "gh-7a7ca6a13d6f",
@@ -52,14 +61,5 @@
     "description": "Server MCP basato sull'accessibility tree di Playwright per navigazione web deterministica e leggera.",
     "url": "https://github.com/microsoft/playwright-mcp/releases/tag/v0.0.86",
     "updated_at": "2026-11-18T18:50:38Z"
-  },
-  {
-    "id": "gh-8d5490de58c1",
-    "name": "vllm-project/vllm",
-    "type": "Release",
-    "tag": "v0.34.0",
-    "description": "Motore di inferenza ad alto throughput: aggiunto supporto FP4 nativo e caching prefissi distribuito.",
-    "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
-    "updated_at": "2026-11-16T23:22:00Z"
   }
 ]
