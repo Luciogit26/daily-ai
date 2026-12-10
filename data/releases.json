@@ -3,10 +3,10 @@
     "id": "gh-a9cd208c224f",
     "name": "upstash/context7",
     "type": "MCP",
-    "tag": "@upstash/context7-mcp@4.",
+    "tag": "ctx7@0.13.3",
     "description": "Server MCP che fornisce documentazione aggiornata e versionata delle librerie direttamente nel prompt.",
-    "url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.8",
-    "updated_at": "2026-12-08T12:45:01Z"
+    "url": "https://github.com/upstash/context7/releases/tag/ctx7%400.13.3",
+    "updated_at": "2026-12-09T12:54:15Z"
   },
   {
     "id": "gh-8d5490de58c1",

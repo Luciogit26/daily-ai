@@ -1,5 +1,45 @@
 [
   {
+    "id": "marktechpost-c0ac0d942c87",
+    "published_at": "2026-12-09T23:43:06Z",
+    "title": "Cohere rilascia Transcribe 2.0 e il modello di riconoscimento vocale Nano da 450M",
+    "category": "Modelli",
+    "summary": "Cohere ha pubblicato Transcribe 2.0, un modello di riconoscimento vocale open-weight da 2 miliardi di parametri con licenza Apache 2.0 e timestamp a livello di parola per 14 lingue. È stata inoltre rilasciata una versione Nano da 450M ottimizzata per dispositivi edge e consumer.",
+    "technical_takeaway": "Fornisce agli sviluppatori un modello speech-to-text open-weight altamente efficiente per il deployment locale.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/"
+  },
+  {
+    "id": "simon-willison-92df9c39a2b6",
+    "published_at": "2026-12-09T22:49:53Z",
+    "title": "Rilasciato datasette-llama-server 0.1a0 per l'esecuzione locale di modelli GGUF",
+    "category": "Framework",
+    "summary": "Il nuovo plugin datasette-llama-server integra un sottoprocesso llama.cpp all'interno di Datasette, consentendo di servire qualsiasi modello in formato GGUF direttamente da Hugging Face tramite un'API compatibile con OpenAI.",
+    "technical_takeaway": "Semplifica l'esecuzione locale di LLM e la prototipazione rapida di applicazioni basate su dati utilizzando l'infrastruttura Datasette.",
+    "source_name": "Simon Willison",
+    "source_url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/"
+  },
+  {
+    "id": "marktechpost-71d39def02c1",
+    "published_at": "2026-12-09T12:11:22Z",
+    "title": "Meta AI rilascia Muse Ember 1.1: modello ultraleggero per sottoattività di agenti",
+    "category": "Modelli",
+    "summary": "Meta ha introdotto Muse Ember 1.1, il modello più compatto della famiglia Muse, progettato specificamente per l'esecuzione di sottoattività all'interno di architetture di agenti IA. Il modello riduce i costi di inferenza e azzera il sovrapprezzo per i prompt estesi.",
+    "technical_takeaway": "Ottimizza i costi e la latenza per l'orchestrazione di agenti IA complessi con sottoattività frequenti.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/"
+  },
+  {
+    "id": "marktechpost-1e3d3206be80",
+    "published_at": "2026-12-09T11:34:21Z",
+    "title": "Google annuncia Gemini 4 Live e Live Translate con latenza vocale ridotta",
+    "category": "Modelli",
+    "summary": "Google DeepMind ha rilasciato Gemini 4 Live, un modello vocale in tempo reale che raggiunge una latenza di prima emissione audio di 0,39 secondi, insieme alle funzionalità di traduzione simultanea per oltre 70 lingue tramite API.",
+    "technical_takeaway": "Permette lo sviluppo di interfacce vocali conversazionali in tempo reale con latenze ridotte per applicazioni interattive.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/"
+  },
+  {
     "id": "simon-willison-e3dbf7ec4338",
     "published_at": "2026-12-08T22:38:00Z",
     "title": "Porting e quantizzazione a 4 bit di modelli di speech-to-text in ONNX",
