@@ -1,12 +1,21 @@
 [
   {
+    "id": "gh-aea08d4a0d10",
+    "name": "microsoft/playwright-mcp",
+    "type": "MCP",
+    "tag": "v0.0.87",
+    "description": "Server MCP basato sull'accessibility tree di Playwright per navigazione web deterministica e leggera.",
+    "url": "https://github.com/microsoft/playwright-mcp/releases/tag/v0.0.87",
+    "updated_at": "2026-12-10T22:52:22Z"
+  },
+  {
     "id": "gh-a9cd208c224f",
     "name": "upstash/context7",
     "type": "MCP",
-    "tag": "ctx7@0.13.3",
+    "tag": "@upstash/context7-mcp@4.",
     "description": "Server MCP che fornisce documentazione aggiornata e versionata delle librerie direttamente nel prompt.",
-    "url": "https://github.com/upstash/context7/releases/tag/ctx7%400.13.3",
-    "updated_at": "2026-12-09T12:54:15Z"
+    "url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.9",
+    "updated_at": "2026-12-10T14:54:10Z"
   },
   {
     "id": "gh-8d5490de58c1",
@@ -52,14 +61,5 @@
     "description": "Server MCP ufficiale GitHub per interrogare PR, issue, release, workflow e code search via API.",
     "url": "https://github.com/github/github-mcp-server/releases/tag/v2.3.0",
     "updated_at": "2026-11-24T15:31:54Z"
-  },
-  {
-    "id": "gh-aea08d4a0d10",
-    "name": "microsoft/playwright-mcp",
-    "type": "MCP",
-    "tag": "v0.0.86",
-    "description": "Server MCP basato sull'accessibility tree di Playwright per navigazione web deterministica e leggera.",
-    "url": "https://github.com/microsoft/playwright-mcp/releases/tag/v0.0.86",
-    "updated_at": "2026-11-18T18:50:38Z"
   }
 ]

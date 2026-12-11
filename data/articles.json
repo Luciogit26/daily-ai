@@ -1,5 +1,65 @@
 [
   {
+    "id": "marktechpost-ea5e1c266b94",
+    "published_at": "2026-12-11T03:32:19Z",
+    "title": "Sakana AI AutoSim converte dati fisici in codice di simulazione",
+    "category": "Framework",
+    "summary": "Sakana AI ha rilasciato AutoSim, un framework open-source in cui agenti di codifica generano simulatori fisici leggibili direttamente dai dati grezzi. Nei benchmark su venti dataset, il sistema ha registrato l'errore sul passo finale più basso rispetto ad alternative come ShinkaEvolve e DISCO.",
+    "technical_takeaway": "Automatizza la generazione di ambienti di simulazione fisica complessi a partire da dati empirici tramite agenti intelligenti.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/"
+  },
+  {
+    "id": "the-verge-b9382a098cc3",
+    "published_at": "2026-12-10T21:28:16Z",
+    "title": "Nvidia manterrà la proprietà dei sistemi cloud AI per evitare il contrabbando",
+    "category": "Industria",
+    "summary": "Il CEO di Nvidia Jensen Huang ha annunciato una nuova politica di conformità in risposta ai rischi di contrabbando di chip avanzati verso mercati soggetti a restrizioni. L'azienda manterrà la proprietà diretta dei sistemi di calcolo forniti ai provider di cloud regionali.",
+    "technical_takeaway": "Ridefinisce i modelli di distribuzione dell'hardware enterprise per i provider cloud sotto stretto controllo normativo statunitense.",
+    "source_name": "The Verge",
+    "source_url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+  },
+  {
+    "id": "the-verge-a894a8967ae8",
+    "published_at": "2026-12-10T19:29:32Z",
+    "title": "Google rilascia i nuovi modelli Gemini per la trascrizione audio",
+    "category": "Modelli",
+    "summary": "Google ha introdotto due nuovi modelli specializzati nella trascrizione audio, integrati direttamente nell'applicazione Gemini. Le nuove architetture migliorano la precisione e consentono l'integrazione di un massimo di 1.000 termini personalizzati.",
+    "technical_takeaway": "Migliora l'accuratezza nei contesti di trascrizione verticale grazie al supporto di vocabolari personalizzati su larga scala.",
+    "source_name": "The Verge",
+    "source_url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+  },
+  {
+    "id": "hugging-face-413991a54afc",
+    "published_at": "2026-12-10T19:15:09Z",
+    "title": "I dati aperti alla base dei modelli Nemotron di NVIDIA",
+    "category": "Modelli",
+    "summary": "NVIDIA ha pubblicato i dataset aperti utilizzati per l'addestramento della sua famiglia di modelli Nemotron, offrendo trasparenza sui dati di pre-addestramento. Questa mossa permette alla comunità di ricerca di analizzare la composizione dei corpora e replicare le metodologie di filtraggio.",
+    "technical_takeaway": "Fornisce risorse fondamentali per ricercatori che mirano a comprendere e replicare i processi di data curation su scala industriale.",
+    "source_name": "Hugging Face",
+    "source_url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
+  },
+  {
+    "id": "ars-technica-446eb411de6a",
+    "published_at": "2026-12-10T17:25:57Z",
+    "title": "Aggiornamento per Gemini Notebook riduce le allucinazioni del 93%",
+    "category": "Strumenti",
+    "summary": "Google ha implementato un importante aggiornamento per il suo ambiente Gemini Notebook, focalizzato sul controllo della veridicità delle risposte. I test indicano una riduzione del 93% dei fenomeni di allucinazione grazie a migliori meccanismi di grounding.",
+    "technical_takeaway": "Incrementa l'affidabilità dei sistemi RAG integrati nei notebook di ricerca per l'analisi documentale complessa.",
+    "source_name": "Ars Technica",
+    "source_url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/"
+  },
+  {
+    "id": "hugging-face-33270ab39ee3",
+    "published_at": "2026-12-10T15:05:52Z",
+    "title": "Addestramento della prossima generazione Olmo su Google Cloud TPU",
+    "category": "Ricerca",
+    "summary": "Il team di Allen AI ha documentato l'uso delle TPU di Google Cloud per l'addestramento dei modelli OLMo, evidenziando le strategie di scalabilità adottate. Il lavoro dimostra l'efficacia delle infrastrutture TPU nell'addestramento open-source ad alte prestazioni.",
+    "technical_takeaway": "Offre metriche e configurazioni utili per ottimizzare l'addestramento di LLM su hardware Google Cloud TPU.",
+    "source_name": "Hugging Face",
+    "source_url": "https://huggingface.co/blog/allenai/google-cloud-neurips"
+  },
+  {
     "id": "marktechpost-c0ac0d942c87",
     "published_at": "2026-12-09T23:43:06Z",
     "title": "Cohere rilascia Transcribe 2.0 e il modello di riconoscimento vocale Nano da 450M",
