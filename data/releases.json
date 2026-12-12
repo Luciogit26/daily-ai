@@ -1,5 +1,14 @@
 [
   {
+    "id": "gh-7a7ca6a13d6f",
+    "name": "modelcontextprotocol/servers",
+    "type": "MCP",
+    "tag": "v2.8.0",
+    "description": "Collezione ufficiale dei server MCP di riferimento per filesystem, Git, database e browser automation.",
+    "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0",
+    "updated_at": "2026-12-11T08:00:33Z"
+  },
+  {
     "id": "gh-aea08d4a0d10",
     "name": "microsoft/playwright-mcp",
     "type": "MCP",
@@ -27,13 +36,13 @@
     "updated_at": "2026-12-08T11:07:57Z"
   },
   {
-    "id": "gh-7a7ca6a13d6f",
-    "name": "modelcontextprotocol/servers",
-    "type": "MCP",
-    "tag": "v2.7.0",
-    "description": "Collezione ufficiale dei server MCP di riferimento per filesystem, Git, database e browser automation.",
-    "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0",
-    "updated_at": "2026-12-05T09:05:24Z"
+    "id": "gh-658041d9da6a",
+    "name": "ollama/ollama",
+    "type": "Release",
+    "tag": "v0.40.22",
+    "description": "Gestione multi-GPU migliorata, supporto structured outputs esteso e avvio rapido dei modelli vision.",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
+    "updated_at": "2026-12-05T16:41:42Z"
   },
   {
     "id": "gh-f67861791956",
@@ -43,15 +52,6 @@
     "description": "Ottimizzazioni CUDA/Metal per modelli MoE sparsi e nuova modalità server compatibile OpenAI Responses.",
     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1",
     "updated_at": "2026-12-04T08:21:49Z"
-  },
-  {
-    "id": "gh-658041d9da6a",
-    "name": "ollama/ollama",
-    "type": "Release",
-    "tag": "v0.40.21",
-    "description": "Gestione multi-GPU migliorata, supporto structured outputs esteso e avvio rapido dei modelli vision.",
-    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
-    "updated_at": "2026-12-04T03:20:31Z"
   },
   {
     "id": "gh-ee54398caa24",
