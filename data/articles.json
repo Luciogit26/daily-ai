@@ -1,5 +1,35 @@
 [
   {
+    "id": "marktechpost-061ffbc8f8fc",
+    "published_at": "2026-12-13T03:17:46Z",
+    "title": "OpenAI rilascia GPT-6.3 Astra con modalità di ragionamento persistente",
+    "category": "Modelli",
+    "summary": "OpenAI ha presentato GPT-6.3 Astra, il nuovo modello di punta ottimizzato per programmazione e lavoro professionale. Mantiene i costi API precedenti e introduce una modalità di ragionamento persistente di 24 ore, ottenendo il 67.3% su Terminal-Bench 4.1.",
+    "technical_takeaway": "Offre agli sviluppatori prestazioni superiori nei task di sviluppo software complessi senza variazioni nei costi tariffari.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/"
+  },
+  {
+    "id": "marktechpost-50d7bb0166ad",
+    "published_at": "2026-12-13T02:41:28Z",
+    "title": "Cloudflare rilascia Clef 2, modello decisionale open-weight su Workers AI",
+    "category": "Modelli",
+    "summary": "Cloudflare ha rilasciato Clef 2 sotto licenza Apache 2.0, basato su un'architettura Mixture-of-Experts Qwen4. Il modello elabora testo, JSON e fino a 32 immagini restituendo distribuzioni di probabilità anz fuelwood di testo libero.",
+    "technical_takeaway": "Consente l'integrazione di un motore decisionale multimodale efficiente e orientato alle probabilità direttamente sull'infrastruttura edge.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/"
+  },
+  {
+    "id": "marktechpost-019b0e8afb8b",
+    "published_at": "2026-12-10T04:21:02Z",
+    "title": "MiniMax rilascia MFlashKV, motore KV cache su SSD a velocità HBM",
+    "category": "Framework",
+    "summary": "MiniMax ha reso open-source MFlashKV, un motore GPU-driven NVMe progettato per servire la KV cache con attenzione sparsa direttamente da SSD. Nei test su tracce agentiche MiniMax-M4, il sistema ha eguagliato il throughput della memoria HBM raggiungendo 53.8K token/s.",
+    "technical_takeaway": "Riduce i colli di bottiglia di memoria nei LLM consentendo di gestire contesti enormi tramite storage a stato solido senza penalizzare le prestazioni.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/"
+  },
+  {
     "id": "marktechpost-eb3baf18ff4d",
     "published_at": "2026-12-12T00:56:45Z",
     "title": "Rilasciato Inkling 2 Mini Base: modello open base MoE da 26.4B",
