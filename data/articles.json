@@ -1,5 +1,45 @@
 [
   {
+    "id": "marktechpost-03aceb9ff6f3",
+    "published_at": "2026-12-15T00:10:03Z",
+    "title": "Analisi comparativa delle piattaforme di inferenza per Kimi K3.1 Pro e DeepSeek V4.1",
+    "category": "Industria",
+    "summary": "Un'analisi dettagliata valuta oltre 30 provider di inferenza per i modelli Kimi K3.1 Pro e DeepSeek V4.1 Flash. Vengono confrontati costi, latenza, throughput e tassi di errore nei task complessi per guidare la scelta dell'infrastruttura.",
+    "technical_takeaway": "Fornisce parametri empirici per ottimizzare il rapporto costo-prestazioni nel deployment di LLM avanzati.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/"
+  },
+  {
+    "id": "simon-willison-92cd29ba2cf1",
+    "published_at": "2026-12-14T22:41:58Z",
+    "title": "Rilasciato sqlite-utils 4.4 con supporto per callback di transazione",
+    "category": "Strumenti",
+    "summary": "La nuova versione di sqlite-utils introduce il parametro before_swap nei metodi di trasformazione ed estrazione delle tabelle. Tale funzionalità consente di ispezionare o modificare la tabella sostitutiva prima del commit definitivo.",
+    "technical_takeaway": "Ottimizza la gestione delle migrazioni di schema complesse all'interno di pipeline basate su SQLite.",
+    "source_name": "Simon Willison",
+    "source_url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/"
+  },
+  {
+    "id": "hugging-face-227cc7531f91",
+    "published_at": "2026-12-14T21:49:44Z",
+    "title": "Inferenza programmatica: compilare richieste in programmi auto-verificanti",
+    "category": "Ricerca",
+    "summary": "IBM Research e Hugging Face presentano un approccio di inferenza programmatica che trasforma le richieste in codice eseguibile e verificabile. Questa tecnica riduce le allucinazioni strutturali costringendo il modello a validare logicamente l'output.",
+    "technical_takeaway": "Migliora l'affidabilità dei flussi agentici convertendo prompt complessi in codice verificabile prima dell'esecuzione.",
+    "source_name": "Hugging Face",
+    "source_url": "https://huggingface.co/blog/ibm-research/programmatic-inference"
+  },
+  {
+    "id": "marktechpost-8fcde79c6a34",
+    "published_at": "2026-12-14T18:23:33Z",
+    "title": "Rilasciato DeepSeek-V4.1-Flash-1214 con supporto per computer use",
+    "category": "Modelli",
+    "summary": "DeepSeek rilascia un aggiornamento con licenza MIT per il modello V4.1-Flash, integrando funzionalità native di controllo desktop e chiamate di tool in parallelo. Il modello raggiunge un punteggio di 61.1 su Terminal-Bench 4.1 mantenendo invariati i costi API.",
+    "technical_takeaway": "Abilitazione di agenti autonomi multimodali open-weight con performance elevate in ambienti terminalari.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/"
+  },
+  {
     "id": "marktechpost-ecd827ef173e",
     "published_at": "2026-12-13T16:54:20Z",
     "title": "Rilasciato Bienenelfe-Mini di Aleph Alpha: MoE 11.9B con 0.65B parametri attivi",
