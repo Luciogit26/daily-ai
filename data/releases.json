@@ -1,5 +1,14 @@
 [
   {
+    "id": "gh-a9cd208c224f",
+    "name": "upstash/context7",
+    "type": "MCP",
+    "tag": "@upstash/context7-mcp@4.",
+    "description": "Server MCP che fornisce documentazione aggiornata e versionata delle librerie direttamente nel prompt.",
+    "url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.11",
+    "updated_at": "2026-12-15T22:18:31Z"
+  },
+  {
     "id": "gh-7a7ca6a13d6f",
     "name": "modelcontextprotocol/servers",
     "type": "MCP",
@@ -16,15 +25,6 @@
     "description": "Server MCP basato sull'accessibility tree di Playwright per navigazione web deterministica e leggera.",
     "url": "https://github.com/microsoft/playwright-mcp/releases/tag/v0.0.87",
     "updated_at": "2026-12-10T22:52:22Z"
-  },
-  {
-    "id": "gh-a9cd208c224f",
-    "name": "upstash/context7",
-    "type": "MCP",
-    "tag": "@upstash/context7-mcp@4.",
-    "description": "Server MCP che fornisce documentazione aggiornata e versionata delle librerie direttamente nel prompt.",
-    "url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.9",
-    "updated_at": "2026-12-10T14:54:10Z"
   },
   {
     "id": "gh-8d5490de58c1",
