@@ -1,5 +1,65 @@
 [
   {
+    "id": "deepmind-f2fa605e58ec",
+    "published_at": "2026-12-16T20:03:38Z",
+    "title": "Google presenta Gemini Live 1 e il nuovo motore Duplex 1",
+    "category": "Modelli",
+    "summary": "Google DeepMind ha annunciato il rilascio di Gemini Live 1 e della nuova architettura Duplex 1 per ottimizzare la conversazione in tempo reale. I modelli introducono latenze ridotte e una gestione avanzata dei flussi audio bidirezionali.",
+    "technical_takeaway": "Migliora la reattività nelle applicazioni vocali interattive basate su LLM.",
+    "source_name": "DeepMind",
+    "source_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+  },
+  {
+    "id": "the-verge-4f754e2a41a9",
+    "published_at": "2026-12-16T18:20:59Z",
+    "title": "Google rimuove l'obbligo delle ricerche AI nelle scuole dopo l'accordo con l'FTC",
+    "category": "Industria",
+    "summary": "Google ha modificato i termini di servizio per i prodotti educativi, consentendo agli amministratori scolastici di disabilitare le funzioni di ricerca basate su intelligenza artificiale. La decisione fa seguito a un accordo transattivo con la Federal Trade Commission statunitense.",
+    "technical_takeaway": "Fornisce maggiore controllo agli istituti scolastici sulla gestione dei dati e dei flussi di ricerca.",
+    "source_name": "The Verge",
+    "source_url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+  },
+  {
+    "id": "the-verge-aef5335eb7a1",
+    "published_at": "2026-12-16T15:45:27Z",
+    "title": "Adobe introduce l'opzione per disabilitare la generazione AI in Photoshop e Lightroom",
+    "category": "Strumenti",
+    "summary": "Adobe ha implementato un nuovo parametro di configurazione per disattivare interamente le funzioni di intelligenza artificiale generativa all'interno della suite Creative Cloud. La modifica parte da Photoshop e Lightroom per rispondere alle richieste di trasparenza degli utenti.",
+    "technical_takeaway": "Permette ai professionisti di escludere i moduli generativi dai propri flussi di lavoro locali.",
+    "source_name": "The Verge",
+    "source_url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
+  },
+  {
+    "id": "marktechpost-b51dab5b3658",
+    "published_at": "2026-12-16T15:27:54Z",
+    "title": "Google rilascia Lyria 4: modello musicale con editing dei singoli stem",
+    "category": "Modelli",
+    "summary": "Google ha presentato Lyria 4, un modello audio generativo in grado di produrre brani fino a 5 minuti e di modificare tracce separate e testi senza rigenerare l'intera composizione. Il servizio è integrato direttamente tramite le API di Gemini.",
+    "technical_takeaway": "Consente la manipolazione granulare delle tracce audio tramite prompt testuali.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/"
+  },
+  {
+    "id": "marktechpost-25d69dc17118",
+    "published_at": "2026-12-16T11:04:07Z",
+    "title": "NVIDIA rilascia Nemotron 3.5 Decision: modello aperto da 8B per agenti AI",
+    "category": "Modelli",
+    "summary": "NVIDIA ha pubblicato Nemotron 3.5 Decision, un modello open-weights da 8 miliardi di parametri ottimizzato per i processi decisionali degli agenti autonomi. L'architettura calcola la probabilità di scelta per ciascuna opzione in un singolo passaggio di inferenza.",
+    "technical_takeaway": "Ottimizza l'efficienza computazionale nella selezione delle azioni per agenti intelligenti.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/"
+  },
+  {
+    "id": "hugging-face-21f8014500f7",
+    "published_at": "2026-12-16T00:00:00Z",
+    "title": "Rilasciato Hugging Face Tokenizers v1.0.0: performance e stabilità",
+    "category": "Framework",
+    "summary": "Hugging Face ha annunciato la versione stabile 1.0.0 della libreria di tokenizzazione. L'aggiornamento introduce ottimizzazioni significative delle prestazioni e corregge criticità nella gestione dei caratteri unicode.",
+    "technical_takeaway": "Garantisce maggiore velocità e robustezza nei processi di preprocessing dei dati testuali.",
+    "source_name": "Hugging Face",
+    "source_url": "https://huggingface.co/blog/tokenizers-v1-release"
+  },
+  {
     "id": "marktechpost-5a4f78e3290b",
     "published_at": "2026-12-16T02:12:42Z",
     "title": "Base Labs rilascia Nibbling: variante ottimizzata di Inkling 2 Small",

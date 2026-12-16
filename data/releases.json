@@ -5,8 +5,17 @@
     "type": "MCP",
     "tag": "@upstash/context7-mcp@4.",
     "description": "Server MCP che fornisce documentazione aggiornata e versionata delle librerie direttamente nel prompt.",
-    "url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.11",
-    "updated_at": "2026-12-15T22:18:31Z"
+    "url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.13",
+    "updated_at": "2026-12-16T13:30:29Z"
+  },
+  {
+    "id": "gh-f67861791956",
+    "name": "ggml-org/llama.cpp",
+    "type": "Release",
+    "tag": "v1.2.0",
+    "description": "Ottimizzazioni CUDA/Metal per modelli MoE sparsi e nuova modalità server compatibile OpenAI Responses.",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0",
+    "updated_at": "2026-12-16T10:52:54Z"
   },
   {
     "id": "gh-7a7ca6a13d6f",
@@ -43,15 +52,6 @@
     "description": "Gestione multi-GPU migliorata, supporto structured outputs esteso e avvio rapido dei modelli vision.",
     "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
     "updated_at": "2026-12-05T16:41:42Z"
-  },
-  {
-    "id": "gh-f67861791956",
-    "name": "ggml-org/llama.cpp",
-    "type": "Release",
-    "tag": "v1.1.1",
-    "description": "Ottimizzazioni CUDA/Metal per modelli MoE sparsi e nuova modalità server compatibile OpenAI Responses.",
-    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1",
-    "updated_at": "2026-12-04T08:21:49Z"
   },
   {
     "id": "gh-ee54398caa24",
