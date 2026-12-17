@@ -18,6 +18,15 @@
     "updated_at": "2026-12-16T10:52:54Z"
   },
   {
+    "id": "gh-658041d9da6a",
+    "name": "ollama/ollama",
+    "type": "Release",
+    "tag": "v0.40.23",
+    "description": "Gestione multi-GPU migliorata, supporto structured outputs esteso e avvio rapido dei modelli vision.",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
+    "updated_at": "2026-12-14T20:48:44Z"
+  },
+  {
     "id": "gh-7a7ca6a13d6f",
     "name": "modelcontextprotocol/servers",
     "type": "MCP",
@@ -43,15 +52,6 @@
     "description": "Motore di inferenza ad alto throughput: aggiunto supporto FP4 nativo e caching prefissi distribuito.",
     "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
     "updated_at": "2026-12-08T11:07:57Z"
-  },
-  {
-    "id": "gh-658041d9da6a",
-    "name": "ollama/ollama",
-    "type": "Release",
-    "tag": "v0.40.22",
-    "description": "Gestione multi-GPU migliorata, supporto structured outputs esteso e avvio rapido dei modelli vision.",
-    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
-    "updated_at": "2026-12-05T16:41:42Z"
   },
   {
     "id": "gh-ee54398caa24",

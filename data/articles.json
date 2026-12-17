@@ -1,5 +1,35 @@
 [
   {
+    "id": "marktechpost-32dc93b83790",
+    "published_at": "2026-12-17T01:08:19Z",
+    "title": "Google rilascia Gemini Decision 2, modello multimodale ottimizzato per decisioni",
+    "category": "Modelli",
+    "summary": "Google ha pubblicato Gemini Decision 2, un modello multimodale progettato per restituire probabilità strutturate anziché testo libero. Il sistema ottiene un punteggio di 79 sull'Artificial Analysis Decision Index con una struttura di costo competitiva.",
+    "technical_takeaway": "Fornisce output probabilistici diretti, utile per sistemi di supporto decisionale automatizzati ad alta efficienza.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/"
+  },
+  {
+    "id": "marktechpost-4e57660070c0",
+    "published_at": "2026-12-15T12:30:29Z",
+    "title": "Genmo introduce Mochi 2, world model da 45B parametri per il controllo robotico",
+    "category": "Modelli",
+    "summary": "Genmo ha presentato Mochi 2, un world model da 45 miliardi di parametri capace di simulare ambienti e controllare sistemi robotici in modalità zero-shot. Il modello garantisce il controllo in tempo reale sfruttando l'architettura hardware di singole GPU NVIDIA B200.",
+    "technical_takeaway": "Consente l'esecuzione di policy di controllo robotico complesse in tempo reale con ridotti requisiti di infrastruttura di calcolo.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/"
+  },
+  {
+    "id": "marktechpost-ab7ce25e8b63",
+    "published_at": "2026-12-15T11:01:02Z",
+    "title": "OpenAI introduce la modalità Skydive per l'interazione vocale e visiva su macOS",
+    "category": "Strumenti",
+    "summary": "OpenAI ha rilasciato Skydive, una modalità desktop per ChatGPT su macOS che acquisisce lo streaming video dello schermo in tempo reale. Il sistema elabora input vocali o testuali per completare task complessi sul sistema operativo in tempi ridotti.",
+    "technical_takeaway": "Migliora l'interazione uomo-macchina basata su agenti multimodali per l'automazione dei flussi di lavoro desktop.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/"
+  },
+  {
     "id": "deepmind-f2fa605e58ec",
     "published_at": "2026-12-16T20:03:38Z",
     "title": "Google presenta Gemini Live 1 e il nuovo motore Duplex 1",
