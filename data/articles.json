@@ -1,5 +1,35 @@
 [
   {
+    "id": "marktechpost-ef28f2aca8f7",
+    "published_at": "2026-12-17T14:14:33Z",
+    "title": "Perplexity rilascia Hydra 1 Flash, modello open-weight da 321B parametri",
+    "category": "Modelli",
+    "summary": "Perplexity ha rilasciato Hydra 1 Flash, un modello open-weight ottimizzato per la ricerca web e basato su architettura MoE. Il sistema vanta 321 miliardi di parametri totali, di cui 8 su 288 attivi per token, e supporta una finestra di contesto di 1 milione di token.",
+    "technical_takeaway": "Offre agli sviluppatori una soluzione MoE ad alta efficienza per compiti di ricerca complessi a costi operativi ridotti.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/"
+  },
+  {
+    "id": "marktechpost-d43faf9f7e4f",
+    "published_at": "2026-12-17T09:25:17Z",
+    "title": "TypeSafe AI rilascia il modello decisionale Jev 1.16 con supporto a lungo termine",
+    "category": "Modelli",
+    "summary": "TypeSafe AI ha pubblicato Jev 1.16, un modello decisionale garantito per almeno 24 mesi che introduce spazi di lavoro dedicati e conformità HIPAA. L'infrastruttura include endpoint dedicati negli Stati Uniti e tariffe promozionali per token.",
+    "technical_takeaway": "Garantisce stabilità a lungo termine e requisiti di conformità normativa per le applicazioni enterprise critiche.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/"
+  },
+  {
+    "id": "marktechpost-50234739eb0b",
+    "published_at": "2026-12-17T05:25:14Z",
+    "title": "Perplexity lancia Guardian 1 Decider per il rilevamento della sicurezza",
+    "category": "Modelli",
+    "summary": "Perplexity ha introdotto Guardian 1 Decider, un modello decisionale progettato specificamente per analizzare log e sessioni di agenti in un unico passaggio in avanti. Il modello ha ottenuto un punteggio di 0.923 AUPRC sul benchmark interno SecDetect.",
+    "technical_takeaway": "Fornisce agli ingegneri della sicurezza uno strumento rapido ed economico per il monitoraggio e il rilevamento delle minacce.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/"
+  },
+  {
     "id": "marktechpost-32dc93b83790",
     "published_at": "2026-12-17T01:08:19Z",
     "title": "Google rilascia Gemini Decision 2, modello multimodale ottimizzato per decisioni",

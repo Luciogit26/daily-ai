@@ -1,12 +1,21 @@
 [
   {
+    "id": "gh-ee54398caa24",
+    "name": "github/github-mcp-server",
+    "type": "MCP",
+    "tag": "v2.4.1",
+    "description": "Server MCP ufficiale GitHub per interrogare PR, issue, release, workflow e code search via API.",
+    "url": "https://github.com/github/github-mcp-server/releases/tag/v2.4.1",
+    "updated_at": "2026-12-17T13:32:37Z"
+  },
+  {
     "id": "gh-a9cd208c224f",
     "name": "upstash/context7",
     "type": "MCP",
     "tag": "@upstash/context7-mcp@4.",
     "description": "Server MCP che fornisce documentazione aggiornata e versionata delle librerie direttamente nel prompt.",
-    "url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.13",
-    "updated_at": "2026-12-16T13:30:29Z"
+    "url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.14",
+    "updated_at": "2026-12-17T10:29:23Z"
   },
   {
     "id": "gh-f67861791956",
@@ -52,14 +61,5 @@
     "description": "Motore di inferenza ad alto throughput: aggiunto supporto FP4 nativo e caching prefissi distribuito.",
     "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
     "updated_at": "2026-12-08T11:07:57Z"
-  },
-  {
-    "id": "gh-ee54398caa24",
-    "name": "github/github-mcp-server",
-    "type": "MCP",
-    "tag": "v2.3.0",
-    "description": "Server MCP ufficiale GitHub per interrogare PR, issue, release, workflow e code search via API.",
-    "url": "https://github.com/github/github-mcp-server/releases/tag/v2.3.0",
-    "updated_at": "2026-11-24T15:31:54Z"
   }
 ]
