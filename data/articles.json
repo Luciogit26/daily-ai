@@ -1,5 +1,45 @@
 [
   {
+    "id": "marktechpost-1ce01fce7df2",
+    "published_at": "2026-12-18T02:26:21Z",
+    "title": "CopilotKit rilascia OpenBot: workspace open source per agenti aziendali",
+    "category": "Strumenti",
+    "summary": "CopilotKit ha pubblicato OpenBot, un ambiente di sviluppo e workspace open source che isola ogni agente in un container sicuro dedicato. La piattaforma supporta il deployment su Kubernetes e l'integrazione con framework di terze parti come LangChain e Mastra.",
+    "technical_takeaway": "Offre alle aziende un'infrastruttura self-hosted pronta per la produzione per la gestione sicura di agenti AI scalabili.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/"
+  },
+  {
+    "id": "hugging-face-2a314de7e867",
+    "published_at": "2026-12-17T22:51:03Z",
+    "title": "Fine-tuning di NVIDIA Nemotron 3.5 per la gestione del handoff nei sistemi multi-agente",
+    "category": "Modelli",
+    "summary": "Viene presentata una guida tecnica sul fine-tuning del modello NVIDIA Nemotron 3.5 focalizzata sull'orchestrazione e il passaggio di consegne (handoff) tra agenti autonomi. L'approccio permette di ottimizzare il routing delle richieste riducendo la latenza nei flussi di lavoro complessi.",
+    "technical_takeaway": "Consente agli sviluppatori di implementare logiche di handoff multi-agente più affidabili ed efficienti tramite modelli open weights.",
+    "source_name": "Hugging Face",
+    "source_url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
+  },
+  {
+    "id": "hugging-face-26040c66e29c",
+    "published_at": "2026-12-17T19:24:18Z",
+    "title": "Integrazione di segmentazione e pointing in vLLM per Molmo 3",
+    "category": "Framework",
+    "summary": "L'aggiornamento introduce il supporto nativo per la segmentazione visiva e il pointing senza testo per il modello Molmo 3 all'interno del motore di inference vLLM. Questa implementazione migliora le capacità di comprensione multimodale spaziale direttamente in fase di serving.",
+    "technical_takeaway": "Ottimizza il deployment in produzione di modelli visivi complessi con una gestione efficiente della memoria in vLLM.",
+    "source_name": "Hugging Face",
+    "source_url": "https://huggingface.co/blog/allenai/molmo3-vllm"
+  },
+  {
+    "id": "hugging-face-ee706ac25855",
+    "published_at": "2026-12-17T17:52:43Z",
+    "title": "Granite Switch 4.1.2: estensione dei modelli frontier con routing condizionale",
+    "category": "Modelli",
+    "summary": "IBM rilascia Granite Switch 4.1.2, un'architettura progettata per potenziare i modelli di frontiera attraverso meccanismi di switch condizionale. Il framework offre nuove opzioni per la combinazione efficiente di diverse competenze specializzate all'interno di un'unica pipeline.",
+    "technical_takeaway": "Fornisce ai ricercatori un nuovo strumento per scalare le prestazioni dei modelli riducendo il costo computazionale attivo.",
+    "source_name": "Hugging Face",
+    "source_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
+  },
+  {
     "id": "marktechpost-ef28f2aca8f7",
     "published_at": "2026-12-17T14:14:33Z",
     "title": "Perplexity rilascia Hydra 1 Flash, modello open-weight da 321B parametri",

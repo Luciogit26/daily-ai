@@ -1,5 +1,14 @@
 [
   {
+    "id": "gh-aea08d4a0d10",
+    "name": "microsoft/playwright-mcp",
+    "type": "MCP",
+    "tag": "v0.0.88",
+    "description": "Server MCP basato sull'accessibility tree di Playwright per navigazione web deterministica e leggera.",
+    "url": "https://github.com/microsoft/playwright-mcp/releases/tag/v0.0.88",
+    "updated_at": "2026-12-17T23:28:40Z"
+  },
+  {
     "id": "gh-ee54398caa24",
     "name": "github/github-mcp-server",
     "type": "MCP",
@@ -43,15 +52,6 @@
     "description": "Collezione ufficiale dei server MCP di riferimento per filesystem, Git, database e browser automation.",
     "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0",
     "updated_at": "2026-12-11T08:00:33Z"
-  },
-  {
-    "id": "gh-aea08d4a0d10",
-    "name": "microsoft/playwright-mcp",
-    "type": "MCP",
-    "tag": "v0.0.87",
-    "description": "Server MCP basato sull'accessibility tree di Playwright per navigazione web deterministica e leggera.",
-    "url": "https://github.com/microsoft/playwright-mcp/releases/tag/v0.0.87",
-    "updated_at": "2026-12-10T22:52:22Z"
   },
   {
     "id": "gh-8d5490de58c1",
