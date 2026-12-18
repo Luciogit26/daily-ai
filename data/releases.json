@@ -1,5 +1,23 @@
 [
   {
+    "id": "gh-a9cd208c224f",
+    "name": "upstash/context7",
+    "type": "MCP",
+    "tag": "@upstash/context7-mcp@4.",
+    "description": "Server MCP che fornisce documentazione aggiornata e versionata delle librerie direttamente nel prompt.",
+    "url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.15",
+    "updated_at": "2026-12-18T13:26:49Z"
+  },
+  {
+    "id": "gh-7a7ca6a13d6f",
+    "name": "modelcontextprotocol/servers",
+    "type": "MCP",
+    "tag": "v2.9.0",
+    "description": "Collezione ufficiale dei server MCP di riferimento per filesystem, Git, database e browser automation.",
+    "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0",
+    "updated_at": "2026-12-18T07:16:33Z"
+  },
+  {
     "id": "gh-aea08d4a0d10",
     "name": "microsoft/playwright-mcp",
     "type": "MCP",
@@ -7,6 +25,15 @@
     "description": "Server MCP basato sull'accessibility tree di Playwright per navigazione web deterministica e leggera.",
     "url": "https://github.com/microsoft/playwright-mcp/releases/tag/v0.0.88",
     "updated_at": "2026-12-17T23:28:40Z"
+  },
+  {
+    "id": "gh-658041d9da6a",
+    "name": "ollama/ollama",
+    "type": "Release",
+    "tag": "v0.40.24",
+    "description": "Gestione multi-GPU migliorata, supporto structured outputs esteso e avvio rapido dei modelli vision.",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
+    "updated_at": "2026-12-17T22:05:01Z"
   },
   {
     "id": "gh-ee54398caa24",
@@ -18,15 +45,6 @@
     "updated_at": "2026-12-17T13:32:37Z"
   },
   {
-    "id": "gh-a9cd208c224f",
-    "name": "upstash/context7",
-    "type": "MCP",
-    "tag": "@upstash/context7-mcp@4.",
-    "description": "Server MCP che fornisce documentazione aggiornata e versionata delle librerie direttamente nel prompt.",
-    "url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.14",
-    "updated_at": "2026-12-17T10:29:23Z"
-  },
-  {
     "id": "gh-f67861791956",
     "name": "ggml-org/llama.cpp",
     "type": "Release",
@@ -34,24 +52,6 @@
     "description": "Ottimizzazioni CUDA/Metal per modelli MoE sparsi e nuova modalità server compatibile OpenAI Responses.",
     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0",
     "updated_at": "2026-12-16T10:52:54Z"
-  },
-  {
-    "id": "gh-658041d9da6a",
-    "name": "ollama/ollama",
-    "type": "Release",
-    "tag": "v0.40.23",
-    "description": "Gestione multi-GPU migliorata, supporto structured outputs esteso e avvio rapido dei modelli vision.",
-    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
-    "updated_at": "2026-12-14T20:48:44Z"
-  },
-  {
-    "id": "gh-7a7ca6a13d6f",
-    "name": "modelcontextprotocol/servers",
-    "type": "MCP",
-    "tag": "v2.8.0",
-    "description": "Collezione ufficiale dei server MCP di riferimento per filesystem, Git, database e browser automation.",
-    "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0",
-    "updated_at": "2026-12-11T08:00:33Z"
   },
   {
     "id": "gh-8d5490de58c1",

@@ -1,5 +1,45 @@
 [
   {
+    "id": "marktechpost-f753dfb06bcb",
+    "published_at": "2026-12-18T14:43:28Z",
+    "title": "Google DeepMind rilascia EmbeddingGemma per la biomedicina",
+    "category": "Modelli",
+    "summary": "Google DeepMind ha pubblicato EmbeddingGemma per Biomedicine, un modello di embedding open da 740M parametri totali (440M attivi). Lo strumento mappa immagini mediche, testi clinici e dati a cella singola in uno spazio condiviso, superando MedSigLIP in 27 benchmark.",
+    "technical_takeaway": "Fornisce ai ricercatori un modello open efficiente per l'embedding multimodale in ambito clinico e biologico.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/"
+  },
+  {
+    "id": "marktechpost-607fc521b83e",
+    "published_at": "2026-12-18T08:24:50Z",
+    "title": "Mistral AI presenta Mistral 5 Flash e Nano in versione open-weight",
+    "category": "Modelli",
+    "summary": "Mistral AI ha rilasciato i modelli Mixture-of-Experts Mistral 5 Flash e Nano, rispettivamente con 422B e 95B parametri totali. Entrambi i modelli supportano una finestra di contesto di 1 milione di token e sono stati co-addestrati con infrastruttura NVIDIA.",
+    "technical_takeaway": "Offre ai team di ricerca modelli MoE ad alte prestazioni con contesti estesi pronti per il deployment locale.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/"
+  },
+  {
+    "id": "openai-59a3bc9939b0",
+    "published_at": "2026-12-18T08:00:00Z",
+    "title": "Rilascio di GPT-Live-1.2 con supporto video full-duplex nativo",
+    "category": "Modelli",
+    "summary": "OpenAI ha introdotto GPT-Live-1.2, un modello in grado di elaborare flussi video in tempo reale con modalità full-duplex. L'architettura consente all'IA di analizzare contenuti visivi condivisi mentre ascolta e risponde vocalmente in parallelo.",
+    "technical_takeaway": "Gli sviluppatori possono integrare flussi video bidirezionali a bassissima latenza tramite le nuove API di OpenAI.",
+    "source_name": "OpenAI",
+    "source_url": "https://openai.com/index/introducing-gpt-live-1-2"
+  },
+  {
+    "id": "simon-willison-dac3b8d27e7d",
+    "published_at": "2026-12-18T07:10:13Z",
+    "title": "Rilasciato il plugin llm-openai-via-codex 0.1a1",
+    "category": "Strumenti",
+    "summary": "È disponibile la versione 0.1a1 del plugin per l'interfaccia a riga di comando LLM, aggiornato per integrarsi con le sessioni OpenAI Codex e ChatGPT. Lo strumento permette di sfruttare l'autenticazione esistente per interrogare i modelli direttamente da terminale.",
+    "technical_takeaway": "Semplifica l'accesso programmatico ai modelli OpenAI tramite CLI utilizzando le sottoscrizioni esistenti.",
+    "source_name": "Simon Willison",
+    "source_url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
+  },
+  {
     "id": "marktechpost-1ce01fce7df2",
     "published_at": "2026-12-18T02:26:21Z",
     "title": "CopilotKit rilascia OpenBot: workspace open source per agenti aziendali",
