@@ -1,5 +1,15 @@
 [
   {
+    "id": "marktechpost-97b002130b3c",
+    "published_at": "2026-12-19T09:26:59Z",
+    "title": "Liquid AI rilascia ParaTTT: addestramento 7,3 volte più rapido rispetto a TTT-MLP",
+    "category": "Ricerca",
+    "summary": "Liquid AI ha presentato ParaTTT, un nuovo metodo che parallelizza i layer di test-time training integrandoli con memorie MLP profonde. Il modello da 340 milioni di parametri supera architetture come Gated DeltaNet e Mamba-2 nei benchmark di estrazione documentale.",
+    "technical_takeaway": "ParaTTT offre agli sviluppatori una soluzione più efficiente per il test-time training, riducendo drasticamente i tempi di calcolo e migliorando il recupero di informazioni.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/"
+  },
+  {
     "id": "marktechpost-a9e9a7296dfa",
     "published_at": "2026-12-19T01:33:27Z",
     "title": "Meta rilascia il modello speech-to-speech Muse Realtime Voice",
