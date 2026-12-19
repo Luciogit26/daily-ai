@@ -1,5 +1,45 @@
 [
   {
+    "id": "marktechpost-a9e9a7296dfa",
+    "published_at": "2026-12-19T01:33:27Z",
+    "title": "Meta rilascia il modello speech-to-speech Muse Realtime Voice",
+    "category": "Modelli",
+    "summary": "Meta ha introdotto Muse Realtime Voice tramite le proprie API, un modello vocale bidirezionale a bassa latenza. Il sistema opera in parallelo ad altri agenti o modelli, con un costo di servizio pari a 0,02 dollari al minuto.",
+    "technical_takeaway": "Abilitazione di interfacce vocali real-time economiche per architetture di agenti conversazionali.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/"
+  },
+  {
+    "id": "the-verge-459b9f1e320f",
+    "published_at": "2026-12-18T22:37:33Z",
+    "title": "Le autorità antitrust statunitensi estendono il controllo ai reverse acquihires",
+    "category": "Industria",
+    "summary": "FTC e DOJ hanno emesso una nuova linea guida che impone la revisione antitrust per le acquisizioni di talenti e tecnologia (reverse acquihires). La misura colpisce la pratica comune tra le grandi aziende tecnologiche di assorbire startup AI aggirando i controlli tradizionali.",
+    "technical_takeaway": "Modifica il panorama regolatorio per le operazioni di M&A e l'acquisizione di team di ricerca nel settore dell'intelligenza artificiale.",
+    "source_name": "The Verge",
+    "source_url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+  },
+  {
+    "id": "openai-88f5bfc0a828",
+    "published_at": "2026-12-18T11:30:00Z",
+    "title": "Monitoraggio della supervisione umana nella ricerca basata su agenti AI",
+    "category": "Ricerca",
+    "summary": "OpenAI ha analizzato il livello di supervisione umana necessario nei processi di ricerca condotti da agenti autonomi. Lo studio traccia le decisioni prese da Codex durante la progettazione degli esperimenti e la capacità dei ricercatori di individuarle.",
+    "technical_takeaway": "Fornisce metriche empiriche per valutare l'autonomia e il controllo umano nei flussi di lavoro di ricerca automatizzati.",
+    "source_name": "OpenAI",
+    "source_url": "https://openai.com/index/human-oversight-of-ai-research"
+  },
+  {
+    "id": "openai-30bc467cf00a",
+    "published_at": "2026-12-18T00:00:00Z",
+    "title": "Ottimizzazione dei modelli OpenAI per inferenza rapida su hardware Etched",
+    "category": "Industria",
+    "summary": "OpenAI ha testato l'accelerazione dell'inferenza dei propri modelli su chip dedicati Etched. È stato possibile sviluppare e ottimizzare un kernel Kimi-K3 in sole 28 ore, raggiungendo il 97% delle stime teoriche di performance.",
+    "technical_takeaway": "Dimostra l'efficacia dell'hardware ASIC specializzato nel ridurre la latenza di inferenza dei modelli linguistici su scala.",
+    "source_name": "OpenAI",
+    "source_url": "https://openai.com/index/faster-inference-with-etched"
+  },
+  {
     "id": "marktechpost-f753dfb06bcb",
     "published_at": "2026-12-18T14:43:28Z",
     "title": "Google DeepMind rilascia EmbeddingGemma per la biomedicina",
