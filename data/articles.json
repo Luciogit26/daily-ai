@@ -1,5 +1,25 @@
 [
   {
+    "id": "marktechpost-657564c09092",
+    "published_at": "2026-12-19T19:11:05Z",
+    "title": "Architettura Mixture of Experts: analisi dei parametri nei modelli MoE",
+    "category": "Ricerca",
+    "summary": "Un'analisi tecnica approfondita sull'architettura Mixture of Experts spiega il funzionamento dei router e del bilanciamento del carico. Viene esaminato il caso dei modelli su larga scala, mostrando come l'inferenza attivi solo una frazione dei parametri totali.",
+    "technical_takeaway": "Comprendere l'efficienza dei modelli MoE consente di ottimizzare l'allocazione della memoria e il throughput durante la fase di inferenza.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/"
+  },
+  {
+    "id": "marktechpost-0893c712454e",
+    "published_at": "2026-12-19T18:34:00Z",
+    "title": "Inworld AI rilascia Realtime STT-1.5 per agenti vocali",
+    "category": "Strumenti",
+    "summary": "Inworld AI ha pubblicato il modello di trascrizione vocale in streaming Realtime STT-1.5, progettato per agenti conversazionali in tempo reale. Il sistema riduce i tassi d'errore del 34%, introduce il rilevamento dei turni SAVA e ottimizza i costi operativi.",
+    "technical_takeaway": "Fornisce agli sviluppatori un motore di speech-to-text a bassa latenza e ridotti costi di gestione per applicazioni vocali interattive.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/"
+  },
+  {
     "id": "marktechpost-97b002130b3c",
     "published_at": "2026-12-19T09:26:59Z",
     "title": "Liquid AI rilascia ParaTTT: addestramento 7,3 volte più rapido rispetto a TTT-MLP",
