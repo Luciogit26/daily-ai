@@ -1,5 +1,25 @@
 [
   {
+    "id": "marktechpost-3c082445b1f6",
+    "published_at": "2026-12-20T15:20:41Z",
+    "title": "Analisi comparativa dei framework per agenti AI: LangGraph, Pydantic AI e Mastra",
+    "category": "Framework",
+    "summary": "Vengono analizzati i principali framework open source per lo sviluppo di agenti AI aggiornati al 2026. L'analisi copre LangGraph per la gestione di grafi con checkpoint, Pydantic AI per la sicurezza dei tipi e Mastra per l'orchestrazione.",
+    "technical_takeaway": "Offre una panoramica tecnica per scegliere il framework di orchestrazione più adatto in base a requisiti di tipizzazione e tolleranza ai guasti.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/"
+  },
+  {
+    "id": "marktechpost-d5317bd4f7a4",
+    "published_at": "2026-12-20T06:17:58Z",
+    "title": "Google Research presenta Model Specializer per il fine-tuning di LLM agentici",
+    "category": "Ricerca",
+    "summary": "Google Research ha introdotto Model Specializer, un sistema sperimentale per il fine-tuning automatizzato dei modelli linguistici. Il framework gestisce il routing tra supervised fine-tuning e ottimizzazione dei prompt, migliorando le performance su set di validazione.",
+    "technical_takeaway": "Fornisce una metodologia algoritmica per automatizzare e ottimizzare il processo di fine-tuning nei sistemi basati su agenti.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/"
+  },
+  {
     "id": "marktechpost-657564c09092",
     "published_at": "2026-12-19T19:11:05Z",
     "title": "Architettura Mixture of Experts: analisi dei parametri nei modelli MoE",
