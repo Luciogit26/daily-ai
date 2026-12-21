@@ -1,5 +1,15 @@
 [
   {
+    "id": "marktechpost-921b6e5ad156",
+    "published_at": "2026-12-21T04:24:45Z",
+    "title": "Prime Intellect rilascia INTELLECT-4, modello agentico open-weight da 284B",
+    "category": "Modelli",
+    "summary": "Prime Intellect ha pubblicato INTELLECT-4, un modello Mixture of Experts (MoE) con architettura open-weight da 284 miliardi di parametri addestrato nativamente come modello linguistico ricorsivo. Ottiene ottime prestazioni nei benchmark per agenti, superando diversi modelli aperti concorrenti.",
+    "technical_takeaway": "Fornisce ai ricercatori un nuovo modello open-weight di grandi dimensioni ottimizzato specificamente per task agentici complessi.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/"
+  },
+  {
     "id": "marktechpost-3c082445b1f6",
     "published_at": "2026-12-20T15:20:41Z",
     "title": "Analisi comparativa dei framework per agenti AI: LangGraph, Pydantic AI e Mastra",
