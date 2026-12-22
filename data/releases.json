@@ -1,12 +1,12 @@
 [
   {
-    "id": "gh-658041d9da6a",
-    "name": "ollama/ollama",
-    "type": "Release",
-    "tag": "v0.40.25",
-    "description": "Gestione multi-GPU migliorata, supporto structured outputs esteso e avvio rapido dei modelli vision.",
-    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
-    "updated_at": "2026-12-19T09:09:59Z"
+    "id": "gh-ee54398caa24",
+    "name": "github/github-mcp-server",
+    "type": "MCP",
+    "tag": "v2.4.2",
+    "description": "Server MCP ufficiale GitHub per interrogare PR, issue, release, workflow e code search via API.",
+    "url": "https://github.com/github/github-mcp-server/releases/tag/v2.4.2",
+    "updated_at": "2026-12-22T14:34:40Z"
   },
   {
     "id": "gh-a9cd208c224f",
@@ -14,8 +14,17 @@
     "type": "MCP",
     "tag": "@upstash/context7-mcp@4.",
     "description": "Server MCP che fornisce documentazione aggiornata e versionata delle librerie direttamente nel prompt.",
-    "url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.15",
-    "updated_at": "2026-12-18T13:26:49Z"
+    "url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.19",
+    "updated_at": "2026-12-22T14:22:47Z"
+  },
+  {
+    "id": "gh-658041d9da6a",
+    "name": "ollama/ollama",
+    "type": "Release",
+    "tag": "v0.40.25",
+    "description": "Gestione multi-GPU migliorata, supporto structured outputs esteso e avvio rapido dei modelli vision.",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+    "updated_at": "2026-12-19T09:09:59Z"
   },
   {
     "id": "gh-7a7ca6a13d6f",
@@ -34,15 +43,6 @@
     "description": "Server MCP basato sull'accessibility tree di Playwright per navigazione web deterministica e leggera.",
     "url": "https://github.com/microsoft/playwright-mcp/releases/tag/v0.0.88",
     "updated_at": "2026-12-17T23:28:40Z"
-  },
-  {
-    "id": "gh-ee54398caa24",
-    "name": "github/github-mcp-server",
-    "type": "MCP",
-    "tag": "v2.4.1",
-    "description": "Server MCP ufficiale GitHub per interrogare PR, issue, release, workflow e code search via API.",
-    "url": "https://github.com/github/github-mcp-server/releases/tag/v2.4.1",
-    "updated_at": "2026-12-17T13:32:37Z"
   },
   {
     "id": "gh-f67861791956",
