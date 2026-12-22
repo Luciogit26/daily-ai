@@ -1,5 +1,35 @@
 [
   {
+    "id": "simon-willison-fc87636fd259",
+    "published_at": "2026-12-21T23:59:32Z",
+    "title": "Rilascio dei nuovi modelli Anthropic Claude Opus e Sonnet 5.6",
+    "category": "Modelli",
+    "summary": "Anthropic ha rilasciato Claude Opus 5.6 e Claude Sonnet 5.6, con la versione Opus che raggiunge il vertice dell'Artificial Analysis Intelligence Index. I nuovi modelli offrono prestazioni superiori a costi di calcolo ridotti rispetto alle generazioni precedenti.",
+    "technical_takeaway": "Garantisce un incremento dell'efficienza e delle capacità di ragionamento a parità o riduzione dei costi per task.",
+    "source_name": "Simon Willison",
+    "source_url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/"
+  },
+  {
+    "id": "the-verge-aa140ca0ac26",
+    "published_at": "2026-12-21T23:05:26Z",
+    "title": "Il Congresso USA approva nuove restrizioni sulle esportazioni di chip",
+    "category": "Industria",
+    "summary": "In seguito a un rilevante scandalo di sicurezza legato a Nvidia, il Congresso statunitense ha approvato tre disegni di legge per il controllo e la stretta sulle esportazioni di semiconduttori avanzati. I provvedimenti includono normative specifiche come l'AI OVERWATCH Act.",
+    "technical_takeaway": "Modifica radicalmente la catena di approvvigionamento hardware globale e i vincoli di conformità per le aziende di semiconduttori.",
+    "source_name": "The Verge",
+    "source_url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+  },
+  {
+    "id": "openai-7bcfd617ed67",
+    "published_at": "2026-12-21T00:00:00Z",
+    "title": "Presentazione di GPT-6.2 Cyber per la sicurezza informatica",
+    "category": "Modelli",
+    "summary": "OpenAI ha annunciato GPT-6.2 Cyber, un nuovo modello ottimizzato per la ricerca sulle vulnerabilità e il reverse engineering binario. Il modello è disponibile in accesso anticipato tramite il programma Daybreak Red.",
+    "technical_takeaway": "Offre agli esperti di sicurezza uno strumento avanzato per l'analisi automatizzata delle vulnerabilità e dei binari.",
+    "source_name": "OpenAI",
+    "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+  },
+  {
     "id": "the-verge-48563e6cfd42",
     "published_at": "2026-12-21T19:00:00Z",
     "title": "Anthropic rilascia i modelli Claude Opus 5.6 e Claude Sonnet 5.6",
