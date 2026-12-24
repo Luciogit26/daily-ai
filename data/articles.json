@@ -1,5 +1,35 @@
 [
   {
+    "id": "marktechpost-4f245f5a03b2",
+    "published_at": "2026-12-24T13:59:18Z",
+    "title": "Microsoft rilascia Agensh 1.5: framework multi-agente per lo sviluppo",
+    "category": "Framework",
+    "summary": "Microsoft Research ha pubblicato Agensh 1.5, un framework open-source per la gestione di agenti multipli senza un agente coordinatore principale. I test dimostrano che 16 agenti Claude superano le prestazioni di un agente singolo su compiti di programmazione complessi con costi inferiori.",
+    "technical_takeaway": "Permette di ottimizzare l'esecuzione di task di programmazione complessi distribuendo il carico su più agenti economici.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/"
+  },
+  {
+    "id": "marktechpost-89f515addee1",
+    "published_at": "2026-12-24T06:45:15Z",
+    "title": "Google rilascia Gemini Helium con contesto da 1 milione di token",
+    "category": "Modelli",
+    "summary": "Google DeepMind ha introdotto Gemini Helium, un modello ottimizzato per la programmazione e i sub-agenti dotato di una finestra di contesto di un milione di token. Il modello mantiene la struttura tariffaria del precedente Gemini Hydrogen pur offrendo prestazioni elevate.",
+    "technical_takeaway": "Offre una soluzione economica ed efficiente per l'elaborazione di codebase estese grazie al contesto ampliato.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/"
+  },
+  {
+    "id": "marktechpost-02230b62efe8",
+    "published_at": "2026-12-24T06:13:54Z",
+    "title": "OpenAI rilascia GPT-6.2 Cyber specializzato in sicurezza informatica",
+    "category": "Modelli",
+    "summary": "OpenAI ha lanciato GPT-6.2 Cyber, un modello orientato alla cybersecurity capace di individuare vulnerabilità, applicare patch ai binari e testare le correzioni. Ha ottenuto l'82,7% su ExploitBench Plus ed è attualmente accessibile solo a clienti selezionati.",
+    "technical_takeaway": "Fornisce capacità avanzate di analisi delle vulnerabilità e correzione automatica del codice per test di sicurezza.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/"
+  },
+  {
     "id": "simon-willison-3ea6e661a5dc",
     "published_at": "2026-12-23T23:55:15Z",
     "title": "Rilascio di Datasette Edit: manipolazione SQLite via WebAssembly",
