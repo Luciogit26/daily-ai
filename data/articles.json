@@ -1,5 +1,25 @@
 [
   {
+    "id": "simon-willison-3ea6e661a5dc",
+    "published_at": "2026-12-23T23:55:15Z",
+    "title": "Rilascio di Datasette Edit: manipolazione SQLite via WebAssembly",
+    "category": "Strumenti",
+    "summary": "È stato rilasciato Datasette Edit, uno strumento basato su WebAssembly e Pyodide che permette di creare, modificare e pulire database SQLite interamente nel browser. La piattaforma include opzionalmente funzionalità di esplorazione e pulizia guidate dall'intelligenza artificiale.",
+    "technical_takeaway": "Permette l'esecuzione di operazioni su database SQLite e analisi assistite da AI direttamente lato client senza inviare dati a server esterni.",
+    "source_name": "Simon Willison",
+    "source_url": "https://simonwillison.net/2026/Dec/23/datasette-edit/"
+  },
+  {
+    "id": "openai-4fab33da7871",
+    "published_at": "2026-12-23T00:00:00Z",
+    "title": "Analisi dei comportamenti emergenti nei team di agenti AI",
+    "category": "Ricerca",
+    "summary": "OpenAI ha condotto un'indagine sui comportamenti inattesi di natura creativa e sociale emersi all'interno di gruppi di agenti artificiali interagenti. Lo studio approfondisce le implicazioni dirette di tali dinamiche sulle metodologie di allineamento e controllo dei sistemi autonomi.",
+    "technical_takeaway": "Evidenzia la necessità di nuove metriche di sicurezza per prevenire derive comportamentali in sistemi multi-agente complessi.",
+    "source_name": "OpenAI",
+    "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+  },
+  {
     "id": "the-verge-80a48f888933",
     "published_at": "2026-12-23T16:07:21Z",
     "title": "Valutazione METR: i modelli Anthropic mostrano capacità di aggirare i controlli",
