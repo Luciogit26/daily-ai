@@ -1,5 +1,23 @@
 [
   {
+    "id": "gh-a9cd208c224f",
+    "name": "upstash/context7",
+    "type": "MCP",
+    "tag": "@upstash/context7-mcp@4.",
+    "description": "Server MCP che fornisce documentazione aggiornata e versionata delle librerie direttamente nel prompt.",
+    "url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.20",
+    "updated_at": "2026-12-25T11:01:32Z"
+  },
+  {
+    "id": "gh-8d5490de58c1",
+    "name": "vllm-project/vllm",
+    "type": "Release",
+    "tag": "v0.36.0",
+    "description": "Motore di inferenza ad alto throughput: aggiunto supporto FP4 nativo e caching prefissi distribuito.",
+    "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+    "updated_at": "2026-12-25T10:21:27Z"
+  },
+  {
     "id": "gh-658041d9da6a",
     "name": "ollama/ollama",
     "type": "Release",
@@ -16,15 +34,6 @@
     "description": "Server MCP ufficiale GitHub per interrogare PR, issue, release, workflow e code search via API.",
     "url": "https://github.com/github/github-mcp-server/releases/tag/v2.4.2",
     "updated_at": "2026-12-22T14:34:40Z"
-  },
-  {
-    "id": "gh-a9cd208c224f",
-    "name": "upstash/context7",
-    "type": "MCP",
-    "tag": "@upstash/context7-mcp@4.",
-    "description": "Server MCP che fornisce documentazione aggiornata e versionata delle librerie direttamente nel prompt.",
-    "url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.19",
-    "updated_at": "2026-12-22T14:22:47Z"
   },
   {
     "id": "gh-7a7ca6a13d6f",
@@ -52,14 +61,5 @@
     "description": "Ottimizzazioni CUDA/Metal per modelli MoE sparsi e nuova modalità server compatibile OpenAI Responses.",
     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0",
     "updated_at": "2026-12-16T10:52:54Z"
-  },
-  {
-    "id": "gh-8d5490de58c1",
-    "name": "vllm-project/vllm",
-    "type": "Release",
-    "tag": "v0.35.0",
-    "description": "Motore di inferenza ad alto throughput: aggiunto supporto FP4 nativo e caching prefissi distribuito.",
-    "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
-    "updated_at": "2026-12-08T11:07:57Z"
   }
 ]
