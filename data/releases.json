@@ -1,5 +1,14 @@
 [
   {
+    "id": "gh-658041d9da6a",
+    "name": "ollama/ollama",
+    "type": "Release",
+    "tag": "v0.40.26",
+    "description": "Gestione multi-GPU migliorata, supporto structured outputs esteso e avvio rapido dei modelli vision.",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+    "updated_at": "2026-12-24T04:43:37Z"
+  },
+  {
     "id": "gh-ee54398caa24",
     "name": "github/github-mcp-server",
     "type": "MCP",
@@ -16,15 +25,6 @@
     "description": "Server MCP che fornisce documentazione aggiornata e versionata delle librerie direttamente nel prompt.",
     "url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.19",
     "updated_at": "2026-12-22T14:22:47Z"
-  },
-  {
-    "id": "gh-658041d9da6a",
-    "name": "ollama/ollama",
-    "type": "Release",
-    "tag": "v0.40.25",
-    "description": "Gestione multi-GPU migliorata, supporto structured outputs esteso e avvio rapido dei modelli vision.",
-    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
-    "updated_at": "2026-12-19T09:09:59Z"
   },
   {
     "id": "gh-7a7ca6a13d6f",
