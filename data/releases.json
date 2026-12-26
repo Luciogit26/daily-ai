@@ -1,5 +1,14 @@
 [
   {
+    "id": "gh-7a7ca6a13d6f",
+    "name": "modelcontextprotocol/servers",
+    "type": "MCP",
+    "tag": "v2.10.0",
+    "description": "Collezione ufficiale dei server MCP di riferimento per filesystem, Git, database e browser automation.",
+    "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0",
+    "updated_at": "2026-12-25T23:44:00Z"
+  },
+  {
     "id": "gh-a9cd208c224f",
     "name": "upstash/context7",
     "type": "MCP",
@@ -34,15 +43,6 @@
     "description": "Server MCP ufficiale GitHub per interrogare PR, issue, release, workflow e code search via API.",
     "url": "https://github.com/github/github-mcp-server/releases/tag/v2.4.2",
     "updated_at": "2026-12-22T14:34:40Z"
-  },
-  {
-    "id": "gh-7a7ca6a13d6f",
-    "name": "modelcontextprotocol/servers",
-    "type": "MCP",
-    "tag": "v2.9.0",
-    "description": "Collezione ufficiale dei server MCP di riferimento per filesystem, Git, database e browser automation.",
-    "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0",
-    "updated_at": "2026-12-18T07:16:33Z"
   },
   {
     "id": "gh-aea08d4a0d10",
