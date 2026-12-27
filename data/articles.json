@@ -1,5 +1,15 @@
 [
   {
+    "id": "marktechpost-5abeaab08293",
+    "published_at": "2026-12-27T10:47:20Z",
+    "title": "Rilasciato Superintelligence 1: modello di ragionamento con 72,9M di parametri",
+    "category": "Modelli",
+    "summary": "CyberTofue ha pubblicato Superintelligence 1, un modello di ragionamento da 72,9 milioni di parametri preaddestrato su 20 miliardi di token. La versione 1.1.0 ottiene il 18,95% su GSM8K e il 79,40% su SciQ, offrendo un nuovo benchmark per i modelli di ridotte dimensioni.",
+    "technical_takeaway": "Fornisce ai ricercatori un modello open-source di dimensioni ridotte per testare le capacità di reasoning su architetture leggere.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/"
+  },
+  {
     "id": "marktechpost-4f245f5a03b2",
     "published_at": "2026-12-24T13:59:18Z",
     "title": "Microsoft rilascia Agensh 1.5: framework multi-agente per lo sviluppo",
