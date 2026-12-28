@@ -1,5 +1,35 @@
 [
   {
+    "id": "marktechpost-fb3c35bd3c54",
+    "published_at": "2026-12-28T16:51:35Z",
+    "title": "Analisi tecnica del Model Context Protocol (MCP)",
+    "category": "Framework",
+    "summary": "Il Model Context Protocol (MCP) è uno standard aperto progettato per connettere in modo sicuro le applicazioni di intelligenza artificiale a fonti di dati e strumenti esterni. Il protocollo astrae l'interfacciamento tramite un'architettura server unificata, semplificando l'integrazione per qualsiasi client compatibile.",
+    "technical_takeaway": "Standardizza l'esposizione di strumenti e dati ai modelli tramite un'unica implementazione server riutilizzabile.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/28/what-is-mcp/"
+  },
+  {
+    "id": "the-verge-cff45173d541",
+    "published_at": "2026-12-28T15:13:10Z",
+    "title": "Nuova normativa statunitense sui controlli all'esportazione di chip AI",
+    "category": "Industria",
+    "summary": "La nuova legislazione sui controlli all'esportazione di semiconduttori avanzati destinati all'accesso cinese sta per diventare legge negli Stati Uniti. Il provvedimento introduce restrizioni stringenti sulle forniture di hardware di calcolo ad alte prestazioni.",
+    "technical_takeaway": "Modifica i vincoli geopolitici e logistici per l'approvvigionamento di cluster di calcolo avanzati su scala globale.",
+    "source_name": "The Verge",
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+  },
+  {
+    "id": "deepmind-a696edd28276",
+    "published_at": "2026-12-27T14:50:31Z",
+    "title": "Misure di sicurezza dedicate alla crittanalisi per Gemini",
+    "category": "Modelli",
+    "summary": "Google DeepMind ha introdotto specifiche salvaguardie orientate alla crittanalisi per i modelli Gemini. L'obiettivo è prevenire abusi e mitigare i rischi legati all'utilizzo improprio delle capacità di decrittazione e analisi di sicurezza dei dati.",
+    "technical_takeaway": "Fornisce ai team di sicurezza un framework di controllo più rigido per prevenire la generazione di exploit e vulnerabilità.",
+    "source_name": "DeepMind",
+    "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+  },
+  {
     "id": "marktechpost-5abeaab08293",
     "published_at": "2026-12-27T10:47:20Z",
     "title": "Rilasciato Superintelligence 1: modello di ragionamento con 72,9M di parametri",
