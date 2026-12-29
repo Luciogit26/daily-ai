@@ -1,5 +1,15 @@
 [
   {
+    "id": "marktechpost-7793215b1153",
+    "published_at": "2026-12-29T03:48:13Z",
+    "title": "Google DeepMind introduce barriere di sicurezza crittografica su Gemini",
+    "category": "Industria",
+    "summary": "Google DeepMind ha implementato restrizioni crittografiche sui modelli Gemini Carbon e Neon per prevenire l'utilizzo non autorizzato nella violazione di sistemi di cifratura standard. Le modifiche consentono comunque la ricerca accademica e la migrazione post-quantistica, sebbene non siano state pubblicate metriche sui tassi di rifiuto.",
+    "technical_takeaway": "Gli sviluppatori che integrano Gemini devono considerare i nuovi limiti operativi nella gestione di algoritmi di crittografia e sicurezza informatica.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/"
+  },
+  {
     "id": "marktechpost-fb3c35bd3c54",
     "published_at": "2026-12-28T16:51:35Z",
     "title": "Analisi tecnica del Model Context Protocol (MCP)",
