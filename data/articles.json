@@ -1,5 +1,35 @@
 [
   {
+    "id": "ansa-9010448333ad",
+    "published_at": "2026-12-29T17:42:05Z",
+    "title": "Google implementa restrizioni su Gemini per la sicurezza informatica",
+    "category": "Industria",
+    "summary": "Google ha introdotto limitazioni nell'utilizzo del modello Gemini per impedire che possa essere impiegato nel bypassare i sistemi di protezione dei dati e le difese di rete. La misura mira a prevenire abusi automatizzati delle capacità di generazione e analisi del modello.",
+    "technical_takeaway": "I sistemi di sicurezza aziendali devono integrare policy di filtraggio per prevenire l'uso improprio di LLM commerciali nei test di penetrazione non autorizzati.",
+    "source_name": "ANSA",
+    "source_url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/28/google-mette-dei-freni-a-gemini-per-proteggere-la-sicurezza-di-internet_0c6fbf35-8bf8-46b4-a786-2d3eaf34f1b0.html"
+  },
+  {
+    "id": "the-verge-410813efb31a",
+    "published_at": "2026-12-29T13:57:14Z",
+    "title": "Aggiornamento della privacy PlayStation: Sony usa i dati per l'addestramento AI",
+    "category": "Industria",
+    "summary": "Sony ha modificato la propria informativa sulla privacy consentendo l'utilizzo dei dati personali raccolti dagli account PlayStation per l'addestramento dei sistemi di intelligenza artificiale. La notifica agli utenti è arrivata successivamente all'implementazione della modifica, sollevando questioni di conformità e trasparenza.",
+    "technical_takeaway": "I professionisti della privacy e gli sviluppatori devono monitorare le nuove policy di data harvesting adottate dalle piattaforme consumer per i dataset di training.",
+    "source_name": "The Verge",
+    "source_url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+  },
+  {
+    "id": "the-verge-5f7be6b405c8",
+    "published_at": "2026-12-29T11:11:29Z",
+    "title": "Anthropic rimuove il modulo 'Umber Finch' dall'app desktop di Claude",
+    "category": "Strumenti",
+    "summary": "Anthropic ha eliminato un modulo dall'applicazione desktop di Claude impiegato per raccogliere informazioni sui dispositivi degli utenti. La componente, identificata da sviluppatori indipendenti, eseguiva query di sistema non dichiarate prima delle proteste della community.",
+    "technical_takeaway": "Gli sviluppatori devono prestare massima attenzione ai controlli di telemetria e alle autorizzazioni di sistema integrate nei client desktop basati su AI.",
+    "source_name": "The Verge",
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+  },
+  {
     "id": "marktechpost-7793215b1153",
     "published_at": "2026-12-29T03:48:13Z",
     "title": "Google DeepMind introduce barriere di sicurezza crittografica su Gemini",
