@@ -1,5 +1,25 @@
 [
   {
+    "id": "the-verge-8fc32d896660",
+    "published_at": "2026-12-30T14:28:47Z",
+    "title": "Indagine dell'FBI sulla violazione dei codici sorgente dei modelli Gemini di Google",
+    "category": "Industria",
+    "summary": "L'FBI sta indagando su un attacco informatico che ha consentito il furto di codice sorgente relativo a recenti versioni dei modelli Gemini di Google. L'incidente ha sollevato forti preoccupazioni sulla sicurezza dei laboratori di IA di punta.",
+    "technical_takeaway": "Rafforzare la sicurezza dei repository e dei laboratori di test è cruciale per prevenire l'esfiltrazione non autorizzata di asset critici di IA.",
+    "source_name": "The Verge",
+    "source_url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+  },
+  {
+    "id": "marktechpost-ca05af0c90af",
+    "published_at": "2026-12-30T10:43:15Z",
+    "title": "Alibaba Qwen rilascia il modello Qwen-Image-3.5 per l'editing d'immagine avanzato",
+    "category": "Modelli",
+    "summary": "Il team Qwen di Alibaba ha presentato Qwen-Image-3.5, un modello hostato per la generazione e la modifica iterativa di immagini. Il sistema supporta l'utilizzo di molteplici immagini di riferimento e punta a elevate prestazioni nei benchmark di editing.",
+    "technical_takeaway": "L'uso di più immagini di riferimento migliora la coerenza nei flussi di lavoro di image editing multi-turno.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/"
+  },
+  {
     "id": "marktechpost-06add70323ba",
     "published_at": "2026-12-29T22:26:25Z",
     "title": "Telegram rilascia TinyASR: modello di riconoscimento vocale da 34 MB",
