@@ -1,5 +1,15 @@
 [
   {
+    "id": "marktechpost-06add70323ba",
+    "published_at": "2026-12-29T22:26:25Z",
+    "title": "Telegram rilascia TinyASR: modello di riconoscimento vocale da 34 MB",
+    "category": "Modelli",
+    "summary": "Telegram ha aggiornato la licenza della sua libreria di riconoscimento vocale on-device TinyASR, passando a Apache 2.0. Il modello supporta 75 lingue con pacchetti compatti tra 30 e 38 MiB.",
+    "technical_takeaway": "Offre agli sviluppatori una soluzione open-weight efficiente per l'elaborazione vocale locale su dispositivi edge.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/"
+  },
+  {
     "id": "ansa-9010448333ad",
     "published_at": "2026-12-29T17:42:05Z",
     "title": "Google implementa restrizioni su Gemini per la sicurezza informatica",
