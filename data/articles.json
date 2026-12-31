@@ -1,5 +1,25 @@
 [
   {
+    "id": "marktechpost-a6dac86b8ae0",
+    "published_at": "2026-12-30T22:40:23Z",
+    "title": "Confronto di 15 framework per agenti AI: analisi di costi e licenze",
+    "category": "Strumenti",
+    "summary": "Uno studio comparativo valuta quindici framework di esecuzione per agenti AI basandosi sul costo per attività completata, gestione dei permessi e dimensioni dei prompt. I dati dimostrano che l'uso dello stesso modello sottostante può variare i costi operativi fino a quattro volte a seconda dell'infrastruttura scelta.",
+    "technical_takeaway": "La scelta del framework di orchestrazione incide drasticamente sull'efficienza economica nell'esecuzione di task complessi con LLM.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/"
+  },
+  {
+    "id": "marktechpost-b79c3cf05b87",
+    "published_at": "2026-12-30T18:15:29Z",
+    "title": "Google Cloud rilascia SpannerCG, grafo di codice open source per agenti",
+    "category": "Framework",
+    "summary": "Google Cloud ha reso open source SpannerCG, un grafo di codice strutturato che permette agli agenti di programmazione di interrogare direttamente le relazioni logiche tramite il protocollo MCP. Questa soluzione architetturale punta a ridurre il consumo di token rispetto alla ricerca tradizionale basata su file.",
+    "technical_takeaway": "L'adozione di rappresentazioni a grafo interrogabili via MCP ottimizza la gestione del contesto nei sistemi di generazione di codice.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/"
+  },
+  {
     "id": "the-verge-8fc32d896660",
     "published_at": "2026-12-30T14:28:47Z",
     "title": "Indagine dell'FBI sulla violazione dei codici sorgente dei modelli Gemini di Google",
