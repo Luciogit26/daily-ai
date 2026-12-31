@@ -1,5 +1,25 @@
 [
   {
+    "id": "marktechpost-1262d50cca96",
+    "published_at": "2026-12-31T17:58:14Z",
+    "title": "Latent Space Programming della CMU migliora MiniMax-H3 su Physics-IQ",
+    "category": "Ricerca",
+    "summary": "Ricercatori della Carnegie Mellon hanno introdotto una tecnica di programmazione dello spazio latente, un metodo training-free in cui un LLM modifica direttamente gli stati latenti di un modello generativo congelato. Applicato a MiniMax-H3, l'approccio ha incrementato le prestazioni sul benchmark Physics-IQ Verified dal 39.8% al 64.9%.",
+    "technical_takeaway": "Consente di guidare modelli generativi congelati tramite LLM senza operazioni di fine-tuning computazionalmente costose.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/"
+  },
+  {
+    "id": "marktechpost-cd263a1fd24d",
+    "published_at": "2026-12-31T08:32:43Z",
+    "title": "Alibaba Qwen rilascia Qwen-Audio-4: modelli per conversazione, ASR e TTS",
+    "category": "Modelli",
+    "summary": "Il team Qwen di Alibaba ha rilasciato Qwen-Audio-4, una serie di modelli vocali ospitati che include varianti per conversazione full-duplex in tempo reale, riconoscimento vocale multilingua su 153 lingue e sintesi vocale con controllo avanzato di stile e timbro.",
+    "technical_takeaway": "Fornisce API vocali avanzate per la gestione di conversazioni duplex e sintesi multilingua ad alte prestazioni.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/"
+  },
+  {
     "id": "marktechpost-a6dac86b8ae0",
     "published_at": "2026-12-30T22:40:23Z",
     "title": "Confronto di 15 framework per agenti AI: analisi di costi e licenze",

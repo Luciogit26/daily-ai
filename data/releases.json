@@ -1,12 +1,21 @@
 [
   {
+    "id": "gh-f67861791956",
+    "name": "ggml-org/llama.cpp",
+    "type": "Release",
+    "tag": "v1.3.0",
+    "description": "Ottimizzazioni CUDA/Metal per modelli MoE sparsi e nuova modalità server compatibile OpenAI Responses.",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0",
+    "updated_at": "2026-12-31T14:33:09Z"
+  },
+  {
     "id": "gh-a9cd208c224f",
     "name": "upstash/context7",
     "type": "MCP",
-    "tag": "@upstash/context7-mcp@4.",
+    "tag": "@upstash/context7-sdk@0.",
     "description": "Server MCP che fornisce documentazione aggiornata e versionata delle librerie direttamente nel prompt.",
-    "url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.21",
-    "updated_at": "2026-12-29T09:27:40Z"
+    "url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-sdk%400.7.2",
+    "updated_at": "2026-12-31T11:57:40Z"
   },
   {
     "id": "gh-7a7ca6a13d6f",
@@ -52,14 +61,5 @@
     "description": "Server MCP basato sull'accessibility tree di Playwright per navigazione web deterministica e leggera.",
     "url": "https://github.com/microsoft/playwright-mcp/releases/tag/v0.0.88",
     "updated_at": "2026-12-17T23:28:40Z"
-  },
-  {
-    "id": "gh-f67861791956",
-    "name": "ggml-org/llama.cpp",
-    "type": "Release",
-    "tag": "v1.2.0",
-    "description": "Ottimizzazioni CUDA/Metal per modelli MoE sparsi e nuova modalità server compatibile OpenAI Responses.",
-    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0",
-    "updated_at": "2026-12-16T10:52:54Z"
   }
 ]
