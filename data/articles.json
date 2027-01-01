@@ -1,5 +1,35 @@
 [
   {
+    "id": "marktechpost-f4762d783601",
+    "published_at": "2027-01-01T13:30:39Z",
+    "title": "Sabi presenta Nimbus-1, chip EEG non a contatto con capacita d'ingresso ridotta",
+    "category": "Industria",
+    "summary": "L'azienda Sabi ha rilasciato i dettagli tecnici di Nimbus-1, un chip EEG innovativo progettato per leggere i segnali cerebrali attraverso i capelli senza l'uso di gel conduttivo. Il dispositivo vanta una capacità d'ingresso di 0,5 pF, risultando significativamente inferiore rispetto ai componenti standard di mercato, sebbene manchino ancora registrazioni cliniche verificate su soggetti umani.",
+    "technical_takeaway": "Rappresenta un potenziale progresso nell'interfaccia cervello-computer hardware, sebbene l'assenza di dati empirici umani richieda cautela.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/"
+  },
+  {
+    "id": "the-verge-739a2bee4202",
+    "published_at": "2027-01-01T13:00:00Z",
+    "title": "Entrano in vigore le nuove normative statali su AI e trasparenza tecnologica",
+    "category": "Industria",
+    "summary": "Con l'inizio dell'anno, diverse giurisdizioni hanno implementato nuove leggi che impongono restrizioni e obblighi di trasparenza per i modelli di intelligenza artificiale di frontiera. Le normative mirano a limitare i rischi legati ai deepfake non dichiarati e a regolamentare l'uso degli algoritmi.",
+    "technical_takeaway": "Gli sviluppatori e le aziende di sistemi frontier devono adeguarsi a rigidi standard di conformità legale e tracciabilità dei contenuti.",
+    "source_name": "The Verge",
+    "source_url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+  },
+  {
+    "id": "marktechpost-0663ef56a5a6",
+    "published_at": "2027-01-01T12:28:34Z",
+    "title": "Analisi degli attacchi di distillazione: meccanismi di estrazione e contromisure",
+    "category": "Ricerca",
+    "summary": "Viene analizzato il funzionamento degli attacchi di distillazione, una tecnica in cui un modello rivale viene addestrato interrogando massicciamente un modello proprietario per replicarne le capacità. L'articolo esamina le vulnerabilità attuali dei sistemi di difesa e le metodologie di mitigazione.",
+    "technical_takeaway": "Offre una panoramica utile per implementare strategie di protezione dei pesi e limitare il furto di proprietà intellettuale tramite API.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/"
+  },
+  {
     "id": "simon-willison-9233f84cd223",
     "published_at": "2026-12-31T23:33:36Z",
     "title": "Rilasci di fine anno: Grok 5 e River-1-Base",
