@@ -1,5 +1,15 @@
 [
   {
+    "id": "simon-willison-9233f84cd223",
+    "published_at": "2026-12-31T23:33:36Z",
+    "title": "Rilasci di fine anno: Grok 5 e River-1-Base",
+    "category": "Modelli",
+    "summary": "Sono stati annunciati i nuovi modelli Grok 5 di SpaceX Super Intelligence e River-1-Base. I benchmark interni indicano prestazioni di rilievo nei contesti ingegneristici, posizionandosi ai vertici dei sistemi attuali.",
+    "technical_takeaway": "Fornisce nuovi parametri di confronto per le prestazioni dei modelli linguistici su domini ingegneristici specifici.",
+    "source_name": "Simon Willison",
+    "source_url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+  },
+  {
     "id": "marktechpost-1262d50cca96",
     "published_at": "2026-12-31T17:58:14Z",
     "title": "Latent Space Programming della CMU migliora MiniMax-H3 su Physics-IQ",
