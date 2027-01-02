@@ -1,5 +1,14 @@
 [
   {
+    "id": "gh-7a7ca6a13d6f",
+    "name": "modelcontextprotocol/servers",
+    "type": "MCP",
+    "tag": "v2.11.0",
+    "description": "Collezione ufficiale dei server MCP di riferimento per filesystem, Git, database e browser automation.",
+    "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0",
+    "updated_at": "2027-01-01T21:21:39Z"
+  },
+  {
     "id": "gh-f67861791956",
     "name": "ggml-org/llama.cpp",
     "type": "Release",
@@ -16,15 +25,6 @@
     "description": "Server MCP che fornisce documentazione aggiornata e versionata delle librerie direttamente nel prompt.",
     "url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-sdk%400.7.2",
     "updated_at": "2026-12-31T11:57:40Z"
-  },
-  {
-    "id": "gh-7a7ca6a13d6f",
-    "name": "modelcontextprotocol/servers",
-    "type": "MCP",
-    "tag": "v2.10.0",
-    "description": "Collezione ufficiale dei server MCP di riferimento per filesystem, Git, database e browser automation.",
-    "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0",
-    "updated_at": "2026-12-25T23:44:00Z"
   },
   {
     "id": "gh-8d5490de58c1",
