@@ -1,5 +1,15 @@
 [
   {
+    "id": "marktechpost-2c9344a503c3",
+    "published_at": "2027-01-02T14:47:06Z",
+    "title": "Rilasciato Grok 5 Beta: modello transformer ricorsivo da 1.800 miliardi di parametri",
+    "category": "Modelli",
+    "summary": "SpaceXSI ha rilasciato Grok 5 Beta, un modello basato su architettura transformer ricorsiva con 1.800 miliardi di parametri ottimizzato per la programmazione e il lavoro di conoscenza. Il modello ottiene un punteggio di 60 sull'Artificial Analysis Intelligence Index e viene proposto a tariffe competitive.",
+    "technical_takeaway": "Offre ai developer un nuovo LLM di fascia alta orientato al coding con prezzi di inferenziazione definiti per token.",
+    "source_name": "MarkTechPost",
+    "source_url": "https://www.marktechpost.com/2027/01/02/spacexsi-grok-5-beta-release/"
+  },
+  {
     "id": "marktechpost-f4762d783601",
     "published_at": "2027-01-01T13:30:39Z",
     "title": "Sabi presenta Nimbus-1, chip EEG non a contatto con capacita d'ingresso ridotta",
